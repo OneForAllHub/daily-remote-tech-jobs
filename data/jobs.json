@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-11-29T06:47:40Z",
-  "count": 26,
+  "updated_at": "2026-11-29T12:44:45Z",
+  "count": 29,
   "jobs": [
+    {
+      "title": "Senior Data Scientist",
+      "company": "Duck Duck Go",
+      "role_group": "AI / ML",
+      "location": "Remote",
+      "salary": "Not specified",
+      "tags": "Data Science",
+      "published_at": "2026-11-29",
+      "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-data-scientist-476639",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Product Engineer, IMS (all genders)",
+      "company": "Distribusion Technologies",
+      "role_group": "Engineering",
+      "location": "Remote job",
+      "salary": "Not specified",
+      "tags": "Technology, Remote",
+      "published_at": "2026-11-29",
+      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Backend Engineer, Core DevOps",
+      "company": "gitlab",
+      "role_group": "DevOps / Cloud",
+      "location": "Remote",
+      "salary": "Not specified",
+      "tags": "DevOps Engineering",
+      "published_at": "2026-11-29",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-core-devops-434401",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "gitlab",
+      "role_group": "AI / ML",
+      "location": "Remote",
+      "salary": "Not specified",
+      "tags": "Data",
+      "published_at": "2026-11-29",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-data-scientist-enterprise-analytics-492606",
+      "source": "Arbeitnow"
+    },
     {
       "title": "Senior Anti-Bot / Scraping Engineer",
       "company": "Adthena",
@@ -11,6 +55,28 @@
       "tags": "Technology",
       "published_at": "2026-11-29",
       "url": "https://www.arbeitnow.co.uk/jobs/companies/adthena/senior-anti-bot-scraping-engineer-london-115375",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Presales System Engineer, Territory - PACA (Remote: Marseille or Aix-based)",
+      "company": "purestorage",
+      "role_group": "AI / ML",
+      "location": "Remote",
+      "salary": "Not specified",
+      "tags": "Sales",
+      "published_at": "2026-11-29",
+      "url": "https://www.arbeitnow.fr/jobs/companies/purestorage/presales-system-engineer-territory-paca-remote-marseille-or-aix-based-352246",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior AI Engineer Kunden-Service",
+      "company": "QuBit Consulting & Solutions AG",
+      "role_group": "AI / ML",
+      "location": "Homeoffice",
+      "salary": "Not specified",
+      "tags": "AI-Engineering & Adoption, Remote",
+      "published_at": "2026-11-29",
+      "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704",
       "source": "Arbeitnow"
     },
     {
@@ -55,39 +121,6 @@
       "tags": "Engineering",
       "published_at": "2026-11-28",
       "url": "https://www.arbeitnow.com/jobs/companies/berlitz/remote-senior-financial-systems-engineer-9820",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Staff Backend Engineer - Search Features & APIs (SABR)",
-      "company": "Constructor",
-      "role_group": "Backend",
-      "location": "Remote",
-      "salary": "Not specified",
-      "tags": "Engineering",
-      "published_at": "2026-11-28",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/staff-backend-engineer-search-features-apis-sabr-munich-460585",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Data Scientist (m/f/d)",
-      "company": "Sport Alliance GmbH",
-      "role_group": "AI / ML",
-      "location": "Remote (Germany)",
-      "salary": "Not specified",
-      "tags": "Data Operations",
-      "published_at": "2026-11-28",
-      "url": "https://www.arbeitnow.com/jobs/companies/sport-alliance-gmbh/remote-senior-data-scientist-118803",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Principal/Senior Clinical Data Scientist",
-      "company": "Precisionmedicinegroup",
-      "role_group": "AI / ML",
-      "location": "Remote",
-      "salary": "Not specified",
-      "tags": "Clinical Solutions",
-      "published_at": "2026-11-28",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-principal-senior-clinical-data-scientist-400100",
       "source": "Arbeitnow"
     },
     {
