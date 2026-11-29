@@ -1,7 +1,7 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--29T12%3A44%3A45Z-brightgreen?style=flat-square)
-![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-29-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--29T18%3A33%3A17Z-brightgreen?style=flat-square)
+![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-23-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Twice-daily auto-updated board of verified remote software engineering, AI/ML, DevOps, and developer jobs.**
@@ -9,24 +9,18 @@
 🌐 **Searchable Job Board:** [https://oneforallhub.github.io/daily-remote-tech-jobs/](https://oneforallhub.github.io/daily-remote-tech-jobs/)
 📦 **JSON:** [`data/jobs.json`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.json) · **CSV:** [`data/jobs.csv`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.csv)
 
-## Latest Remote Tech Openings (29)
+## Latest Remote Tech Openings (23)
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Data & Business Analyst – Agrarberatung (m/w/d)](https://www.arbeitnow.com/jobs/companies/claudius-wurth-agrarberatung/data-business-analyst-agrarberatung-berlin-241671) | Claudius Wurth Agrarberatung | `Engineering` | Berlin | Not specified | 2026-11-29 |
+| [AI Solution Architect (m/w/d)](https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-435927) | virtual7 GmbH | `AI / ML` | Homeoffice | Not specified | 2026-11-29 |
+| [Senior Oracle Data Engineer (m/w/d)](https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-430239) | virtual7 GmbH | `Data` | Homeoffice | Not specified | 2026-11-29 |
+| [Detection & Security Automation Engineer (m/w/d)](https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409) | virtual7 GmbH | `Engineering` | Homeoffice | Not specified | 2026-11-29 |
 | [Senior Data Scientist](https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-data-scientist-476639) | Duck Duck Go | `AI / ML` | Remote | Not specified | 2026-11-29 |
 | [Senior Product Engineer, IMS (all genders)](https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908) | Distribusion Technologies | `Engineering` | Remote job | Not specified | 2026-11-29 |
-| [Senior Backend Engineer, Core DevOps](https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-core-devops-434401) | gitlab | `DevOps / Cloud` | Remote | Not specified | 2026-11-29 |
-| [Data Scientist, Enterprise Analytics](https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-data-scientist-enterprise-analytics-492606) | gitlab | `AI / ML` | Remote | Not specified | 2026-11-29 |
-| [Senior Anti-Bot / Scraping Engineer](https://www.arbeitnow.co.uk/jobs/companies/adthena/senior-anti-bot-scraping-engineer-london-115375) | Adthena | `Engineering` | London I UK Remote | Not specified | 2026-11-29 |
 | [Presales System Engineer, Territory - PACA (Remote: Ma…](https://www.arbeitnow.fr/jobs/companies/purestorage/presales-system-engineer-territory-paca-remote-marseille-or-aix-based-352246) | purestorage | `AI / ML` | Remote | Not specified | 2026-11-29 |
-| [Senior AI Engineer Kunden-Service](https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704) | QuBit Consulting & Solution… | `AI / ML` | Homeoffice | Not specified | 2026-11-29 |
-| [Solutions Engineer: ERP Integrations Expert (d/f/m)](https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-solutions-engineer-erp-integrations-expert-149931) | Luminovo GmbH | `Engineering` | 🇪🇺 Europe (remote) | Not specified | 2026-11-28 |
-| [Software Engineer (m/w/d) Backend, Security und Infras…](https://www.arbeitnow.com/jobs/companies/alpha-software-gmbh/software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356) | ALPHA Software GmbH | `DevOps / Cloud` | Berlin | Not specified | 2026-11-28 |
-| [Senior Frontend Developer React/TypeScript – Designsys…](https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110) | Rockstardevelopers GmbH | `Frontend` | Berlin | Not specified | 2026-11-28 |
-| [Senior Financial Systems Engineer (m/f/d)](https://www.arbeitnow.com/jobs/companies/berlitz/remote-senior-financial-systems-engineer-9820) | Berlitz | `Engineering` | Germany Remote | Not specified | 2026-11-28 |
-| [Développeur·se Back-end senior : nouvelle app avec +1M…](https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-247663) | iara. | `Backend` | Paris | Not specified | 2026-11-28 |
-| [Software Engineer, Clinical AI Devices](https://www.arbeitnow.fr/jobs/companies/deephealth/remote-software-engineer-clinical-ai-devices-paris-414322) | DeepHealth | `AI / ML` | Remote job | Not specified | 2026-11-28 |
-| [Senior AI Engineer (Java / Spring Boot / Kafka)](https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031) | QuBit Consulting & Solution… | `AI / ML` | Homeoffice | Not specified | 2026-11-28 |
+| [Gebäudetechnikplaner-in Sanitär / Sanitärplaner-in](https://www.arbeitnow.ch/jobs/companies/wl-partner-ag/gebaudetechnikplaner-in-sanitar-sanitarplaner-in-rapperswil-jona-399340) | W+L Partner AG | `Engineering` | Rapperswil-Jona | Not specified | 2026-11-29 |
 | [Produktspezialist:in (German-speaking)](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) | Creative Force | `AI / ML` | Europe, EMEA, Germany,… | Not specified | 2026-11-25 |
 | [WordPress Theme & Plugin Developer](https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179) | Steward Web Development | `Full-Stack` | Americas, LATAM, Canada… | $57K - $67K | 2026-11-24 |
 | [Content Reviewer - United States](https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177) | TELUS Digital | `AI / ML` | USA | $14/hour | 2026-11-19 |

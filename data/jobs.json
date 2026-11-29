@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-11-29T12:44:45Z",
-  "count": 29,
+  "updated_at": "2026-11-29T18:33:17Z",
+  "count": 23,
   "jobs": [
+    {
+      "title": "Data & Business Analyst – Agrarberatung (m/w/d)",
+      "company": "Claudius Wurth Agrarberatung",
+      "role_group": "Engineering",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Business Analyst",
+      "published_at": "2026-11-29",
+      "url": "https://www.arbeitnow.com/jobs/companies/claudius-wurth-agrarberatung/data-business-analyst-agrarberatung-berlin-241671",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "AI Solution Architect (m/w/d)",
+      "company": "virtual7 GmbH",
+      "role_group": "AI / ML",
+      "location": "Homeoffice",
+      "salary": "Not specified",
+      "tags": "Customer Cluster Environment, Transportation & Energy, Remote",
+      "published_at": "2026-11-29",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-435927",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Oracle Data Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "role_group": "Data",
+      "location": "Homeoffice",
+      "salary": "Not specified",
+      "tags": "Customer Cluster Finance, Remote",
+      "published_at": "2026-11-29",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-430239",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Detection & Security Automation Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "role_group": "Engineering",
+      "location": "Homeoffice",
+      "salary": "Not specified",
+      "tags": "Customer Cluster Defense & Public Security, Remote",
+      "published_at": "2026-11-29",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409",
+      "source": "Arbeitnow"
+    },
     {
       "title": "Senior Data Scientist",
       "company": "Duck Duck Go",
@@ -25,39 +69,6 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Backend Engineer, Core DevOps",
-      "company": "gitlab",
-      "role_group": "DevOps / Cloud",
-      "location": "Remote",
-      "salary": "Not specified",
-      "tags": "DevOps Engineering",
-      "published_at": "2026-11-29",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-core-devops-434401",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Data Scientist, Enterprise Analytics",
-      "company": "gitlab",
-      "role_group": "AI / ML",
-      "location": "Remote",
-      "salary": "Not specified",
-      "tags": "Data",
-      "published_at": "2026-11-29",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-data-scientist-enterprise-analytics-492606",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Anti-Bot / Scraping Engineer",
-      "company": "Adthena",
-      "role_group": "Engineering",
-      "location": "London I UK Remote",
-      "salary": "Not specified",
-      "tags": "Technology",
-      "published_at": "2026-11-29",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/adthena/senior-anti-bot-scraping-engineer-london-115375",
-      "source": "Arbeitnow"
-    },
-    {
       "title": "Presales System Engineer, Territory - PACA (Remote: Marseille or Aix-based)",
       "company": "purestorage",
       "role_group": "AI / ML",
@@ -69,91 +80,14 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior AI Engineer Kunden-Service",
-      "company": "QuBit Consulting & Solutions AG",
-      "role_group": "AI / ML",
-      "location": "Homeoffice",
+      "title": "Gebäudetechnikplaner-in Sanitär / Sanitärplaner-in",
+      "company": "W+L Partner AG",
+      "role_group": "Engineering",
+      "location": "Rapperswil-Jona",
       "salary": "Not specified",
-      "tags": "AI-Engineering & Adoption, Remote",
+      "tags": "Remote, Building, Supply, Safety Services Engineering",
       "published_at": "2026-11-29",
-      "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Solutions Engineer: ERP Integrations Expert (d/f/m)",
-      "company": "Luminovo GmbH",
-      "role_group": "Engineering",
-      "location": "🇪🇺 Europe (remote)",
-      "salary": "Not specified",
-      "tags": "Revenue",
-      "published_at": "2026-11-28",
-      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-solutions-engineer-erp-integrations-expert-149931",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Software Engineer (m/w/d) Backend, Security und Infrastruktur, 100 % remote",
-      "company": "ALPHA Software GmbH",
-      "role_group": "DevOps / Cloud",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, Software Development",
-      "published_at": "2026-11-28",
-      "url": "https://www.arbeitnow.com/jobs/companies/alpha-software-gmbh/software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d)",
-      "company": "Rockstardevelopers GmbH",
-      "role_group": "Frontend",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, Software Development",
-      "published_at": "2026-11-28",
-      "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Financial Systems Engineer (m/f/d)",
-      "company": "Berlitz",
-      "role_group": "Engineering",
-      "location": "Germany Remote",
-      "salary": "Not specified",
-      "tags": "Engineering",
-      "published_at": "2026-11-28",
-      "url": "https://www.arbeitnow.com/jobs/companies/berlitz/remote-senior-financial-systems-engineer-9820",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Développeur·se Back-end senior : nouvelle app avec +1M users prête à passer un cap !",
-      "company": "iara.",
-      "role_group": "Backend",
-      "location": "Paris",
-      "salary": "Not specified",
-      "tags": "Remote, Software Development",
-      "published_at": "2026-11-28",
-      "url": "https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-247663",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Software Engineer, Clinical AI Devices",
-      "company": "DeepHealth",
-      "role_group": "AI / ML",
-      "location": "Remote job",
-      "salary": "Not specified",
-      "tags": "R&D, Remote",
-      "published_at": "2026-11-28",
-      "url": "https://www.arbeitnow.fr/jobs/companies/deephealth/remote-software-engineer-clinical-ai-devices-paris-414322",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior AI Engineer (Java / Spring Boot / Kafka)",
-      "company": "QuBit Consulting & Solutions AG",
-      "role_group": "AI / ML",
-      "location": "Homeoffice",
-      "salary": "Not specified",
-      "tags": "AI-Engineering & Adoption, Remote",
-      "published_at": "2026-11-28",
-      "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031",
+      "url": "https://www.arbeitnow.ch/jobs/companies/wl-partner-ag/gebaudetechnikplaner-in-sanitar-sanitarplaner-in-rapperswil-jona-399340",
       "source": "Arbeitnow"
     },
     {
