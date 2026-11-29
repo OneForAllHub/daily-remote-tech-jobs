@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-11-28T18:31:44Z",
-  "count": 24,
+  "updated_at": "2026-11-29T00:35:48Z",
+  "count": 26,
   "jobs": [
+    {
+      "title": "Solutions Engineer: ERP Integrations Expert (d/f/m)",
+      "company": "Luminovo GmbH",
+      "role_group": "Engineering",
+      "location": "🇪🇺 Europe (remote)",
+      "salary": "Not specified",
+      "tags": "Revenue",
+      "published_at": "2026-11-28",
+      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-solutions-engineer-erp-integrations-expert-149931",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Software Engineer (m/w/d) Backend, Security und Infrastruktur, 100 % remote",
+      "company": "ALPHA Software GmbH",
+      "role_group": "DevOps / Cloud",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Software Development",
+      "published_at": "2026-11-28",
+      "url": "https://www.arbeitnow.com/jobs/companies/alpha-software-gmbh/software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d)",
+      "company": "Rockstardevelopers GmbH",
+      "role_group": "Frontend",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Software Development",
+      "published_at": "2026-11-28",
+      "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
+      "source": "Arbeitnow"
+    },
     {
       "title": "Senior Financial Systems Engineer (m/f/d)",
       "company": "Berlitz",
@@ -36,25 +69,36 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Teamleiter Jahresabschluss / Steuerberater (m/w/d)",
-      "company": "Hypertrics GmbH",
+      "title": "Principal/Senior Clinical Data Scientist",
+      "company": "Precisionmedicinegroup",
       "role_group": "AI / ML",
-      "location": "Homeoffice",
+      "location": "Remote",
       "salary": "Not specified",
-      "tags": "Remote",
+      "tags": "Clinical Solutions",
       "published_at": "2026-11-28",
-      "url": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-teamleiter-jahresabschluss-steuerberater-dresden-68358",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-principal-senior-clinical-data-scientist-400100",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Software Engineer, Canvas Core",
-      "company": "Mural",
-      "role_group": "Engineering",
-      "location": "United Kingdom Remote",
+      "title": "Lead Data Engineer (Active SC clearance)",
+      "company": "Akersystems",
+      "role_group": "Data",
+      "location": "Remote/Home Based",
       "salary": "Not specified",
-      "tags": "Engineering",
+      "tags": "Delivery",
       "published_at": "2026-11-28",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/mural/remote-senior-software-engineer-canvas-core-86264",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-133815",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Développeur·se Back-end senior : nouvelle app avec +1M users prête à passer un cap !",
+      "company": "iara.",
+      "role_group": "Backend",
+      "location": "Paris",
+      "salary": "Not specified",
+      "tags": "Remote, Software Development",
+      "published_at": "2026-11-28",
+      "url": "https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-247663",
       "source": "Arbeitnow"
     },
     {
@@ -77,28 +121,6 @@
       "tags": "AI-Engineering & Adoption, Remote",
       "published_at": "2026-11-28",
       "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior DevOps Engineer (m/w/d)",
-      "company": "celebrate company GmbH",
-      "role_group": "DevOps / Cloud",
-      "location": "Homeoffice",
-      "salary": "Not specified",
-      "tags": "DevOps, Remote",
-      "published_at": "2026-11-27",
-      "url": "https://www.arbeitnow.com/jobs/companies/celebrate-company-gmbh/remote-senior-devops-engineer-hamburg-216097",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior RWE Program Manager - Data/IA Expert",
-      "company": "Excelya",
-      "role_group": "Engineering",
-      "location": "Paris, France",
-      "salary": "Not specified",
-      "tags": "Consulting, Pharmaceuticals, Operations, Remote",
-      "published_at": "2026-11-27",
-      "url": "https://www.arbeitnow.fr/jobs/companies/excelya/remote-senior-rwe-program-manager-data-ia-expert-paris-435162",
       "source": "Arbeitnow"
     },
     {
