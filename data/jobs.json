@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-11-29T00:35:48Z",
+  "updated_at": "2026-11-29T06:47:40Z",
   "count": 26,
   "jobs": [
+    {
+      "title": "Senior Anti-Bot / Scraping Engineer",
+      "company": "Adthena",
+      "role_group": "Engineering",
+      "location": "London I UK Remote",
+      "salary": "Not specified",
+      "tags": "Technology",
+      "published_at": "2026-11-29",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/adthena/senior-anti-bot-scraping-engineer-london-115375",
+      "source": "Arbeitnow"
+    },
     {
       "title": "Solutions Engineer: ERP Integrations Expert (d/f/m)",
       "company": "Luminovo GmbH",
@@ -77,17 +88,6 @@
       "tags": "Clinical Solutions",
       "published_at": "2026-11-28",
       "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-principal-senior-clinical-data-scientist-400100",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Lead Data Engineer (Active SC clearance)",
-      "company": "Akersystems",
-      "role_group": "Data",
-      "location": "Remote/Home Based",
-      "salary": "Not specified",
-      "tags": "Delivery",
-      "published_at": "2026-11-28",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-133815",
       "source": "Arbeitnow"
     },
     {

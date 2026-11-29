@@ -1,6 +1,6 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--29T00%3A35%3A48Z-brightgreen?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--29T06%3A47%3A40Z-brightgreen?style=flat-square)
 ![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-26-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
@@ -13,6 +13,7 @@
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Senior Anti-Bot / Scraping Engineer](https://www.arbeitnow.co.uk/jobs/companies/adthena/senior-anti-bot-scraping-engineer-london-115375) | Adthena | `Engineering` | London I UK Remote | Not specified | 2026-11-29 |
 | [Solutions Engineer: ERP Integrations Expert (d/f/m)](https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-solutions-engineer-erp-integrations-expert-149931) | Luminovo GmbH | `Engineering` | 🇪🇺 Europe (remote) | Not specified | 2026-11-28 |
 | [Software Engineer (m/w/d) Backend, Security und Infras…](https://www.arbeitnow.com/jobs/companies/alpha-software-gmbh/software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356) | ALPHA Software GmbH | `DevOps / Cloud` | Berlin | Not specified | 2026-11-28 |
 | [Senior Frontend Developer React/TypeScript – Designsys…](https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110) | Rockstardevelopers GmbH | `Frontend` | Berlin | Not specified | 2026-11-28 |
@@ -20,7 +21,6 @@
 | [Staff Backend Engineer - Search Features & APIs (SABR)](https://www.arbeitnow.com/jobs/companies/constructor/staff-backend-engineer-search-features-apis-sabr-munich-460585) | Constructor | `Backend` | Remote | Not specified | 2026-11-28 |
 | [Senior Data Scientist (m/f/d)](https://www.arbeitnow.com/jobs/companies/sport-alliance-gmbh/remote-senior-data-scientist-118803) | Sport Alliance GmbH | `AI / ML` | Remote (Germany) | Not specified | 2026-11-28 |
 | [Principal/Senior Clinical Data Scientist](https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-principal-senior-clinical-data-scientist-400100) | Precisionmedicinegroup | `AI / ML` | Remote | Not specified | 2026-11-28 |
-| [Lead Data Engineer (Active SC clearance)](https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-133815) | Akersystems | `Data` | Remote/Home Based | Not specified | 2026-11-28 |
 | [Développeur·se Back-end senior : nouvelle app avec +1M…](https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-247663) | iara. | `Backend` | Paris | Not specified | 2026-11-28 |
 | [Software Engineer, Clinical AI Devices](https://www.arbeitnow.fr/jobs/companies/deephealth/remote-software-engineer-clinical-ai-devices-paris-414322) | DeepHealth | `AI / ML` | Remote job | Not specified | 2026-11-28 |
 | [Senior AI Engineer (Java / Spring Boot / Kafka)](https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031) | QuBit Consulting & Solution… | `AI / ML` | Homeoffice | Not specified | 2026-11-28 |
