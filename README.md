@@ -1,7 +1,7 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--30T00%3A40%3A33Z-brightgreen?style=flat-square)
-![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-18-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--30T07%3A06%3A42Z-brightgreen?style=flat-square)
+![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-17-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Twice-daily auto-updated board of verified remote software engineering, AI/ML, DevOps, and developer jobs.**
@@ -9,11 +9,10 @@
 🌐 **Searchable Job Board:** [https://oneforallhub.github.io/daily-remote-tech-jobs/](https://oneforallhub.github.io/daily-remote-tech-jobs/)
 📦 **JSON:** [`data/jobs.json`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.json) · **CSV:** [`data/jobs.csv`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.csv)
 
-## Latest Remote Tech Openings (18)
+## Latest Remote Tech Openings (17)
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [AI Agent Builder Intern (Student Project / 3- 6 Months)](https://www.arbeitnow.co.uk/jobs/companies/transreport-limited/ai-agent-builder-intern-student-project-3-6-months-london-91002) | Transreport Limited | `AI / ML` | London | Not specified | 2026-11-29 |
 | [Remote Fullstack Developer (Java/ React) – Deutsch)](https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-fullstack-developer-java-react-deutsch-zurich-157767) | PROSTAFF Schweiz GmbH | `Full-Stack` | Zürich | Not specified | 2026-11-29 |
 | [Remote Adobe AEM Forms Developer (Deutsch)](https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-adobe-aem-forms-developer-deutsch-zurich-440705) | PROSTAFF Schweiz GmbH | `Engineering` | Zürich | Not specified | 2026-11-29 |
 | [Produktspezialist:in (German-speaking)](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) | Creative Force | `AI / ML` | Europe, EMEA, Germany,… | Not specified | 2026-11-25 |
