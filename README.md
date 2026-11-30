@@ -1,7 +1,7 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--30T07%3A06%3A42Z-brightgreen?style=flat-square)
-![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-17-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--30T12%3A53%3A09Z-brightgreen?style=flat-square)
+![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-22-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Twice-daily auto-updated board of verified remote software engineering, AI/ML, DevOps, and developer jobs.**
@@ -9,10 +9,16 @@
 🌐 **Searchable Job Board:** [https://oneforallhub.github.io/daily-remote-tech-jobs/](https://oneforallhub.github.io/daily-remote-tech-jobs/)
 📦 **JSON:** [`data/jobs.json`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.json) · **CSV:** [`data/jobs.csv`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.csv)
 
-## Latest Remote Tech Openings (17)
+## Latest Remote Tech Openings (22)
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Senior Fullstack Developer:in (Java + Spring Boot / An…](https://www.arbeitnow.com/jobs/companies/wintama-it-solutions-gmbh/senior-fullstack-developerin-java-spring-boot-angular-grunwald-322893) | Wintama IT Solutions GmbH | `Full-Stack` | Grünwald | Not specified | 2026-11-30 |
+| [Head of Tech & Operations (m/w/d)](https://www.arbeitnow.com/jobs/companies/lotaro/head-of-tech-operations-munich-148480) | LOTARO | `Engineering` | Munich | Not specified | 2026-11-30 |
+| [Account Executive, Product Sales Specialist (Unstructu…](https://www.arbeitnow.com/jobs/companies/rubrik/remote-account-executive-product-sales-specialist-unstructured-data-dach-177686) | Rubrik | `Engineering` | Remote | Not specified | 2026-11-30 |
+| [HR Data Migration Specialist – Oracle HCM / SAP / ADP…](https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/hr-data-migration-specialist-oracle-hcm-sap-adp-freelance-berlin-101177) | Sidekick Network GmbH & Co.… | `Engineering` | Berlin | Not specified | 2026-11-30 |
+| [Software Engineer in Test](https://www.arbeitnow.ch/jobs/companies/previse-systems-ag/software-engineer-in-test-zurich-81337) | Previse Systems AG | `Engineering` | Zürich | Not specified | 2026-11-30 |
+| [Freelance Product Manager – AI for Quality & Regulatory](https://www.arbeitnow.ch/jobs/companies/acodis-ag/freelance-product-manager-ai-for-quality-regulatory-zurich-87414) | Acodis AG | `AI / ML` | Zürich | Not specified | 2026-11-30 |
 | [Remote Fullstack Developer (Java/ React) – Deutsch)](https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-fullstack-developer-java-react-deutsch-zurich-157767) | PROSTAFF Schweiz GmbH | `Full-Stack` | Zürich | Not specified | 2026-11-29 |
 | [Remote Adobe AEM Forms Developer (Deutsch)](https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-adobe-aem-forms-developer-deutsch-zurich-440705) | PROSTAFF Schweiz GmbH | `Engineering` | Zürich | Not specified | 2026-11-29 |
 | [Produktspezialist:in (German-speaking)](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) | Creative Force | `AI / ML` | Europe, EMEA, Germany,… | Not specified | 2026-11-25 |
@@ -29,7 +35,6 @@
 | [US Remote Patient Care Advocate (Customer Service)](https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168) | VXI Global Solutions | `Engineering` | USA | $25k - $35k | 2026-11-06 |
 | [Freelance Writer](https://remotive.com/remote-jobs/writing/freelance-writer-1185979) | IAPWE | `Engineering` | Worldwide | $50-$75 /hour | 2026-11-04 |
 | [Freelance Copywriter](https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306) | Coalition Technologies | `Engineering` | Worldwide | $20k -$35k | 2026-11-02 |
-| [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) | Fluence International, Inc. | `DevOps / Cloud` | Worldwide | $3.5k–$5k/month | 2026-10-29 |
 
 ## Dedicated Topic & SEO Pages
 

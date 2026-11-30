@@ -1,7 +1,73 @@
 {
-  "updated_at": "2026-11-30T07:06:42Z",
-  "count": 17,
+  "updated_at": "2026-11-30T12:53:09Z",
+  "count": 22,
   "jobs": [
+    {
+      "title": "Senior Fullstack Developer:in (Java + Spring Boot / Angular)",
+      "company": "Wintama IT Solutions GmbH",
+      "role_group": "Full-Stack",
+      "location": "Grünwald",
+      "salary": "Not specified",
+      "tags": "Remote, Software Development",
+      "published_at": "2026-11-30",
+      "url": "https://www.arbeitnow.com/jobs/companies/wintama-it-solutions-gmbh/senior-fullstack-developerin-java-spring-boot-angular-grunwald-322893",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Head of Tech & Operations (m/w/d)",
+      "company": "LOTARO",
+      "role_group": "Engineering",
+      "location": "Munich",
+      "salary": "Not specified",
+      "tags": "Remote, Software Development",
+      "published_at": "2026-11-30",
+      "url": "https://www.arbeitnow.com/jobs/companies/lotaro/head-of-tech-operations-munich-148480",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Account Executive, Product Sales Specialist (Unstructured Data) - DACH",
+      "company": "Rubrik",
+      "role_group": "Engineering",
+      "location": "Remote",
+      "salary": "Not specified",
+      "tags": "Sales",
+      "published_at": "2026-11-30",
+      "url": "https://www.arbeitnow.com/jobs/companies/rubrik/remote-account-executive-product-sales-specialist-unstructured-data-dach-177686",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "HR Data Migration Specialist – Oracle HCM / SAP / ADP (Freelance)",
+      "company": "Sidekick Network GmbH & Co. KG",
+      "role_group": "Engineering",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, SAP/ERP Consulting, Development",
+      "published_at": "2026-11-30",
+      "url": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/hr-data-migration-specialist-oracle-hcm-sap-adp-freelance-berlin-101177",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Software Engineer in Test",
+      "company": "Previse Systems AG",
+      "role_group": "Engineering",
+      "location": "Zürich",
+      "salary": "Not specified",
+      "tags": "Remote, Quality Assurance, Inspection",
+      "published_at": "2026-11-30",
+      "url": "https://www.arbeitnow.ch/jobs/companies/previse-systems-ag/software-engineer-in-test-zurich-81337",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Freelance Product Manager – AI for Quality & Regulatory",
+      "company": "Acodis AG",
+      "role_group": "AI / ML",
+      "location": "Zürich",
+      "salary": "Not specified",
+      "tags": "Remote, Product Management",
+      "published_at": "2026-11-30",
+      "url": "https://www.arbeitnow.ch/jobs/companies/acodis-ag/freelance-product-manager-ai-for-quality-regulatory-zurich-87414",
+      "source": "Arbeitnow"
+    },
     {
       "title": "Remote Fullstack Developer (Java/ React) – Deutsch)",
       "company": "PROSTAFF Schweiz GmbH",
@@ -176,17 +242,6 @@
       "tags": "accounting, excel, research, data analysis, bookkeeping",
       "published_at": "2026-11-02",
       "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-      "source": "Remotive"
-    },
-    {
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "role_group": "DevOps / Cloud",
-      "location": "Worldwide",
-      "salary": "$3.5k–$5k/month",
-      "tags": "admin, api, AWS, backend, cloud",
-      "published_at": "2026-10-29",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
       "source": "Remotive"
     }
   ]
