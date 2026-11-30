@@ -1,7 +1,7 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--30T12%3A53%3A09Z-brightgreen?style=flat-square)
-![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-22-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--30T18%3A52%3A06Z-brightgreen?style=flat-square)
+![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-31-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Twice-daily auto-updated board of verified remote software engineering, AI/ML, DevOps, and developer jobs.**
@@ -9,14 +9,23 @@
 🌐 **Searchable Job Board:** [https://oneforallhub.github.io/daily-remote-tech-jobs/](https://oneforallhub.github.io/daily-remote-tech-jobs/)
 📦 **JSON:** [`data/jobs.json`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.json) · **CSV:** [`data/jobs.csv`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.csv)
 
-## Latest Remote Tech Openings (22)
+## Latest Remote Tech Openings (31)
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Senior Data Scientist - Research EU/UK (m/f/x)](https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-495921) | Makersite GmbH | `AI / ML` | Remote job | Not specified | 2026-11-30 |
+| [Account Executive - API Sales](https://www.arbeitnow.com/jobs/companies/modash/remote-account-executive-api-sales-germany-204210) | Modash | `Engineering` | Germany | Not specified | 2026-11-30 |
+| [Lead Quantum Applications Engineer (m/f/d)](https://www.arbeitnow.com/jobs/companies/rhymeq-technologies-gmbh/lead-quantum-applications-engineer-berlin-212272) | RhymeQ Technologies GmbH | `Engineering` | Berlin | Not specified | 2026-11-30 |
+| [Unpaid Internship- AI-Stable diffusion & Generative AI…](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-414857) | IndieKidz GmbH | `AI / ML` | Berlin | Not specified | 2026-11-30 |
+| [Senior Paid Social Manager](https://www.arbeitnow.com/jobs/companies/spread-group/remote-senior-paid-social-manager-berlin-292790) | Spread Group | `AI / ML` | Remote job | Not specified | 2026-11-30 |
 | [Senior Fullstack Developer:in (Java + Spring Boot / An…](https://www.arbeitnow.com/jobs/companies/wintama-it-solutions-gmbh/senior-fullstack-developerin-java-spring-boot-angular-grunwald-322893) | Wintama IT Solutions GmbH | `Full-Stack` | Grünwald | Not specified | 2026-11-30 |
 | [Head of Tech & Operations (m/w/d)](https://www.arbeitnow.com/jobs/companies/lotaro/head-of-tech-operations-munich-148480) | LOTARO | `Engineering` | Munich | Not specified | 2026-11-30 |
 | [Account Executive, Product Sales Specialist (Unstructu…](https://www.arbeitnow.com/jobs/companies/rubrik/remote-account-executive-product-sales-specialist-unstructured-data-dach-177686) | Rubrik | `Engineering` | Remote | Not specified | 2026-11-30 |
-| [HR Data Migration Specialist – Oracle HCM / SAP / ADP…](https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/hr-data-migration-specialist-oracle-hcm-sap-adp-freelance-berlin-101177) | Sidekick Network GmbH & Co.… | `Engineering` | Berlin | Not specified | 2026-11-30 |
+| [Principal Data Platform Engineer - SC cleared](https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-principal-data-platform-engineer-sc-cleared-15742) | Akersystems | `DevOps / Cloud` | Remote/Home Based | Not specified | 2026-11-30 |
+| [Lead Software Engineer (Active SC)](https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-software-engineer-active-sc-413282) | Akersystems | `Engineering` | Remote/Home Based | Not specified | 2026-11-30 |
+| [Lead Data Platform Engineer - SC cleared](https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-platform-engineer-sc-cleared-222720) | Akersystems | `DevOps / Cloud` | Remote/Home Based | Not specified | 2026-11-30 |
+| [Lead Data Engineer (Active SC clearance)](https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-123902) | Akersystems | `Data` | Remote/Home Based | Not specified | 2026-11-30 |
+| [RTL Verification Engineer](https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-rtl-verification-engineer-grenoble-126940) | Vertical Compute | `Engineering` | Remote job | Not specified | 2026-11-30 |
 | [Software Engineer in Test](https://www.arbeitnow.ch/jobs/companies/previse-systems-ag/software-engineer-in-test-zurich-81337) | Previse Systems AG | `Engineering` | Zürich | Not specified | 2026-11-30 |
 | [Freelance Product Manager – AI for Quality & Regulatory](https://www.arbeitnow.ch/jobs/companies/acodis-ag/freelance-product-manager-ai-for-quality-regulatory-zurich-87414) | Acodis AG | `AI / ML` | Zürich | Not specified | 2026-11-30 |
 | [Remote Fullstack Developer (Java/ React) – Deutsch)](https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-fullstack-developer-java-react-deutsch-zurich-157767) | PROSTAFF Schweiz GmbH | `Full-Stack` | Zürich | Not specified | 2026-11-29 |
