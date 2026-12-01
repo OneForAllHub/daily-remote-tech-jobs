@@ -1,7 +1,7 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--01T08%3A02%3A32Z-brightgreen?style=flat-square)
-![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-25-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--01T13%3A47%3A35Z-brightgreen?style=flat-square)
+![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-24-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Twice-daily auto-updated board of verified remote software engineering, AI/ML, DevOps, and developer jobs.**
@@ -9,21 +9,20 @@
 🌐 **Searchable Job Board:** [https://oneforallhub.github.io/daily-remote-tech-jobs/](https://oneforallhub.github.io/daily-remote-tech-jobs/)
 📦 **JSON:** [`data/jobs.json`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.json) · **CSV:** [`data/jobs.csv`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.csv)
 
-## Latest Remote Tech Openings (25)
+## Latest Remote Tech Openings (24)
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Forward Deployed Implementation Engineer (Germany)](https://www.arbeitnow.com/jobs/companies/tenex/remote-forward-deployed-implementation-engineer-germany-61441) | Tenex | `Engineering` | Remote-Germany | Not specified | 2026-12-01 |
-| [Test Engineer – Testdesign, Testkoordination, Testauto…](https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/test-engineer-testdesign-testkoordination-testautomatisierung-berlin-98287) | Rockstardevelopers GmbH | `Engineering` | Berlin | Not specified | 2026-12-01 |
-| [Staff Software Engineer, Security Factory: Static Anal…](https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-software-engineer-security-factory-static-analysis-94728) | gitlab | `Engineering` | Remote | Not specified | 2026-12-01 |
-| [Senior Assigned Support Engineer (EMEA)](https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-assigned-support-engineer-emea-57599) | gitlab | `Engineering` | Remote | Not specified | 2026-12-01 |
-| [Intermediate Software Engineer, Security Factory: Vuln…](https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-intermediate-software-engineer-security-factory-vulnerability-management-214881) | gitlab | `Engineering` | Remote | Not specified | 2026-12-01 |
-| [Backend Engineer (Python),AI Engineering: Agent Founda…](https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-backend-engineer-pythonai-engineering-agent-foundations-228260) | gitlab | `AI / ML` | Remote | Not specified | 2026-12-01 |
-| [Forward Deployed Implementation Engineer (London)](https://www.arbeitnow.co.uk/jobs/companies/tenex/remote-forward-deployed-implementation-engineer-london-32683) | Tenex | `Engineering` | Remote-United Kingdom | Not specified | 2026-12-01 |
+| [Senior Sales Engineer - UK](https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-sales-engineer-uk-478382) | Camunda | `Engineering` | Remote | Not specified | 2026-12-01 |
+| [Senior Product Design Engineer (m/f/d)](https://www.arbeitnow.com/jobs/companies/re-cap/senior-product-design-engineer-berlin-171321) | Re Cap | `Engineering` | Germany - remote | Not specified | 2026-12-01 |
+| [Kundenservice Inbound & Backoffice (m/w/d) - Photovolt…](https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/kundenservice-inbound-backoffice-photovoltaik-und-solar-100-homeoffice-berlin-154500) | hey contact heroes GmbH | `AI / ML` | Berlin | Not specified | 2026-12-01 |
+| [Fullstack-Entwickler:in TypeScript / Next.js](https://www.arbeitnow.com/jobs/companies/tomorrowmind-gmbh/fullstack-entwicklerin-typescript-nextjs-berlin-52703) | TomorrowMind GmbH | `Full-Stack` | Berlin | Not specified | 2026-12-01 |
+| [Senior Platform Engineer (DevOps & Backend)](https://www.arbeitnow.com/jobs/companies/tomorrowmind-gmbh/senior-platform-engineer-devops-backend-berlin-290576) | TomorrowMind GmbH | `DevOps / Cloud` | Berlin | Not specified | 2026-12-01 |
+| [Full-Stack-Entwickler (KI-Startup FinTech)](https://www.arbeitnow.com/jobs/companies/adric/full-stack-entwickler-ki-startup-fintech-berlin-144193) | adric | `Full-Stack` | Berlin | Not specified | 2026-12-01 |
+| [Security Sales Engineer (m/w/d) German C1](https://www.arbeitnow.com/jobs/companies/locaterisk-gmbh/security-sales-engineer-german-c1-berlin-224522) | LocateRisk GmbH | `Engineering` | Berlin | Not specified | 2026-12-01 |
+| [(Senior) Support Engineer Omnissa Workspace ONE UEM (m…](https://www.arbeitnow.com/jobs/companies/evoila-frankfurt-gmbh/senior-support-engineer-omnissa-workspace-one-uem-berlin-371166) | evoila Frankfurt GmbH | `Engineering` | Berlin | Not specified | 2026-12-01 |
 | [Software Test Engineer](https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-52522) | SwissPeak Partners GmbH | `Engineering` | Remote job | Not specified | 2026-12-01 |
-| [Business Developer Semiconductor & Photonics](https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-business-developer-semiconductor-photonics-eindhoven-205277) | Itility B.V. | `Engineering` | Remote job | Not specified | 2026-12-01 |
-| [Cloud Engineer (Tech Lead)](https://www.arbeitnow.nl/jobs/companies/luscii/remote-cloud-engineer-tech-lead-utrecht-54906) | Luscii | `DevOps / Cloud` | Remote job | Not specified | 2026-12-01 |
-| [Founding Solutions & Customer Success Engineer (m/f/d)](https://www.arbeitnow.com/jobs/companies/formbricks-gmbh/founding-solutions-customer-success-engineer-berlin-88627) | Formbricks GmbH | `Engineering` | Berlin | Not specified | 2026-11-30 |
+| [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) | Fluence International, Inc. | `DevOps / Cloud` | Worldwide | $3.5k–$5k/month | 2026-11-29 |
 | [Produktspezialist:in (German-speaking)](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) | Creative Force | `AI / ML` | Europe, EMEA, Germany,… | Not specified | 2026-11-25 |
 | [WordPress Theme & Plugin Developer](https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179) | Steward Web Development | `Full-Stack` | Americas, LATAM, Canada… | $57K - $67K | 2026-11-24 |
 | [Content Reviewer - United States](https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177) | TELUS Digital | `AI / ML` | USA | $14/hour | 2026-11-19 |
