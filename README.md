@@ -1,7 +1,7 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--01T13%3A47%3A35Z-brightgreen?style=flat-square)
-![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-24-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--01T19%3A41%3A03Z-brightgreen?style=flat-square)
+![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-30-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Twice-daily auto-updated board of verified remote software engineering, AI/ML, DevOps, and developer jobs.**
@@ -9,18 +9,24 @@
 🌐 **Searchable Job Board:** [https://oneforallhub.github.io/daily-remote-tech-jobs/](https://oneforallhub.github.io/daily-remote-tech-jobs/)
 📦 **JSON:** [`data/jobs.json`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.json) · **CSV:** [`data/jobs.csv`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.csv)
 
-## Latest Remote Tech Openings (24)
+## Latest Remote Tech Openings (30)
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Senior Sales Engineer - UK](https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-sales-engineer-uk-478382) | Camunda | `Engineering` | Remote | Not specified | 2026-12-01 |
-| [Senior Product Design Engineer (m/f/d)](https://www.arbeitnow.com/jobs/companies/re-cap/senior-product-design-engineer-berlin-171321) | Re Cap | `Engineering` | Germany - remote | Not specified | 2026-12-01 |
-| [Kundenservice Inbound & Backoffice (m/w/d) - Photovolt…](https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/kundenservice-inbound-backoffice-photovoltaik-und-solar-100-homeoffice-berlin-154500) | hey contact heroes GmbH | `AI / ML` | Berlin | Not specified | 2026-12-01 |
-| [Fullstack-Entwickler:in TypeScript / Next.js](https://www.arbeitnow.com/jobs/companies/tomorrowmind-gmbh/fullstack-entwicklerin-typescript-nextjs-berlin-52703) | TomorrowMind GmbH | `Full-Stack` | Berlin | Not specified | 2026-12-01 |
-| [Senior Platform Engineer (DevOps & Backend)](https://www.arbeitnow.com/jobs/companies/tomorrowmind-gmbh/senior-platform-engineer-devops-backend-berlin-290576) | TomorrowMind GmbH | `DevOps / Cloud` | Berlin | Not specified | 2026-12-01 |
-| [Full-Stack-Entwickler (KI-Startup FinTech)](https://www.arbeitnow.com/jobs/companies/adric/full-stack-entwickler-ki-startup-fintech-berlin-144193) | adric | `Full-Stack` | Berlin | Not specified | 2026-12-01 |
-| [Security Sales Engineer (m/w/d) German C1](https://www.arbeitnow.com/jobs/companies/locaterisk-gmbh/security-sales-engineer-german-c1-berlin-224522) | LocateRisk GmbH | `Engineering` | Berlin | Not specified | 2026-12-01 |
-| [(Senior) Support Engineer Omnissa Workspace ONE UEM (m…](https://www.arbeitnow.com/jobs/companies/evoila-frankfurt-gmbh/senior-support-engineer-omnissa-workspace-one-uem-berlin-371166) | evoila Frankfurt GmbH | `Engineering` | Berlin | Not specified | 2026-12-01 |
+| [Junior Influencer Manager (m/w/d) – AI-native \| E-Com…](https://www.arbeitnow.com/jobs/companies/skinbro-gmbh/junior-influencer-manager-ai-native-e-commerce-remote-hamburg-36316) | SKINBRO GmbH | `AI / ML` | Hamburg | Not specified | 2026-12-01 |
+| [Projektmanager:in Kanzlei-Digitalisierung & Software-E…](https://www.arbeitnow.com/jobs/companies/pennylane-sas/projektmanagerin-kanzlei-digitalisierung-software-einfuhrung-berlin-190031) | Pennylane SAS | `Engineering` | Berlin | Not specified | 2026-12-01 |
+| [Vertriebsprofi (m/w/d) Süddeutschland sowie DACH-Region](https://www.arbeitnow.com/jobs/companies/lehmann-umt-gmbh/vertriebsprofi-suddeutschland-sowie-dach-region-berlin-260559) | Lehmann-UMT GmbH | `Engineering` | Berlin | Not specified | 2026-12-01 |
+| [Lead AI Engineer (m/w/d) – Remote](https://www.arbeitnow.com/jobs/companies/maia/lead-ai-engineer-remote-berlin-326051) | MAIA | `AI / ML` | Berlin | Not specified | 2026-12-01 |
+| [(Senior) Product Engineer – AI (m/f/d) – Remote](https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-387706) | MAIA | `AI / ML` | Berlin | Not specified | 2026-12-01 |
+| [(Senior) Software Engineer – AI (m/f/d) – Remote](https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-371385) | MAIA | `AI / ML` | Berlin | Not specified | 2026-12-01 |
+| [(Senior) AI Engineer (m/f/d) – Remote](https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-356875) | MAIA | `AI / ML` | Berlin | Not specified | 2026-12-01 |
+| [Senior Backend Engineer – Platform & Reliability](https://www.arbeitnow.com/jobs/companies/maesn/senior-backend-engineer-platform-reliability-berlin-285741) | Maesn | `DevOps / Cloud` | Berlin | Not specified | 2026-12-01 |
+| [Junior IT-Berater (m/w/d) – Daten & Business Intellige…](https://www.arbeitnow.com/jobs/companies/wayunit-gmbh/junior-it-berater-daten-business-intelligence-berlin-174355) | wayunit GmbH | `Data` | Berlin | Not specified | 2026-12-01 |
+| [Solution Engineer / Technical Product Manager (m/w/d)](https://www.arbeitnow.com/jobs/companies/sediwork/solution-engineer-technical-product-manager-berlin-173794) | SEDIWORK | `Engineering` | Berlin | Not specified | 2026-12-01 |
+| [Technical Lead / Head of Engineering](https://www.arbeitnow.co.uk/jobs/companies/gp-triage/technical-lead-head-of-engineering-london-290716) | GP Triage | `Engineering` | London | Not specified | 2026-12-01 |
+| [Data Engineer, AI & Analytics (FTC)](https://www.arbeitnow.co.uk/jobs/companies/masabi/data-engineer-ai-analytics-ftc-london-85861) | Masabi | `AI / ML` | United Kingdom - Remote | Not specified | 2026-12-01 |
+| [AI Engineer (FTC)](https://www.arbeitnow.co.uk/jobs/companies/masabi/ai-engineer-ftc-london-154925) | Masabi | `AI / ML` | United Kingdom - Remote | Not specified | 2026-12-01 |
+| [Senior AI Infrastructure Consultant](https://www.arbeitnow.co.uk/jobs/companies/technimove/remote-senior-ai-infrastructure-consultant-382438) | Technimove | `AI / ML` | Remote | Not specified | 2026-12-01 |
 | [Software Test Engineer](https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-52522) | SwissPeak Partners GmbH | `Engineering` | Remote job | Not specified | 2026-12-01 |
 | [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) | Fluence International, Inc. | `DevOps / Cloud` | Worldwide | $3.5k–$5k/month | 2026-11-29 |
 | [Produktspezialist:in (German-speaking)](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) | Creative Force | `AI / ML` | Europe, EMEA, Germany,… | Not specified | 2026-11-25 |
