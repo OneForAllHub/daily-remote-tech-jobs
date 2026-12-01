@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-11-30T18:52:06Z",
-  "count": 31,
+  "updated_at": "2026-12-01T01:01:43Z",
+  "count": 29,
   "jobs": [
+    {
+      "title": "Founding Solutions & Customer Success Engineer (m/f/d)",
+      "company": "Formbricks GmbH",
+      "role_group": "Engineering",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Customer Service",
+      "published_at": "2026-11-30",
+      "url": "https://www.arbeitnow.com/jobs/companies/formbricks-gmbh/founding-solutions-customer-success-engineer-berlin-88627",
+      "source": "Arbeitnow"
+    },
     {
       "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
       "company": "Makersite GmbH",
@@ -69,25 +80,14 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Head of Tech & Operations (m/w/d)",
-      "company": "LOTARO",
+      "title": "Forward Deployed Engineer - EMEA",
+      "company": "Redpanda Data",
       "role_group": "Engineering",
-      "location": "Munich",
+      "location": "UK - Remote",
       "salary": "Not specified",
-      "tags": "Remote, Software Development",
+      "tags": "Customer Success",
       "published_at": "2026-11-30",
-      "url": "https://www.arbeitnow.com/jobs/companies/lotaro/head-of-tech-operations-munich-148480",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Account Executive, Product Sales Specialist (Unstructured Data) - DACH",
-      "company": "Rubrik",
-      "role_group": "Engineering",
-      "location": "Remote",
-      "salary": "Not specified",
-      "tags": "Sales",
-      "published_at": "2026-11-30",
-      "url": "https://www.arbeitnow.com/jobs/companies/rubrik/remote-account-executive-product-sales-specialist-unstructured-data-dach-177686",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/redpanda-data/remote-forward-deployed-engineer-emea-226294",
       "source": "Arbeitnow"
     },
     {
@@ -165,28 +165,6 @@
       "tags": "Remote, Product Management",
       "published_at": "2026-11-30",
       "url": "https://www.arbeitnow.ch/jobs/companies/acodis-ag/freelance-product-manager-ai-for-quality-regulatory-zurich-87414",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Remote Fullstack Developer (Java/ React) – Deutsch)",
-      "company": "PROSTAFF Schweiz GmbH",
-      "role_group": "Full-Stack",
-      "location": "Zürich",
-      "salary": "Not specified",
-      "tags": "Remote, Software Development",
-      "published_at": "2026-11-29",
-      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-fullstack-developer-java-react-deutsch-zurich-157767",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Remote Adobe AEM Forms Developer (Deutsch)",
-      "company": "PROSTAFF Schweiz GmbH",
-      "role_group": "Engineering",
-      "location": "Zürich",
-      "salary": "Not specified",
-      "tags": "Remote, Software Development",
-      "published_at": "2026-11-29",
-      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-adobe-aem-forms-developer-deutsch-zurich-440705",
       "source": "Arbeitnow"
     },
     {
