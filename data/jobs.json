@@ -1,38 +1,27 @@
 {
-  "updated_at": "2026-12-02T01:28:36Z",
-  "count": 30,
+  "updated_at": "2026-12-02T07:59:38Z",
+  "count": 20,
   "jobs": [
     {
-      "title": "Senior AI-Native Full-Stack Developer - Java (Spring Boot) + Vue.js I Remote within Europe",
-      "company": "Interactivated Solutions",
-      "role_group": "AI / ML",
-      "location": "Groningen",
+      "title": "Senior/Leading Software Engineer (fintech)",
+      "company": "TechBiz Global GmbH",
+      "role_group": "Engineering",
+      "location": "Remote job",
       "salary": "Not specified",
-      "tags": "Remote, Software Development",
+      "tags": "Engineering, Remote",
       "published_at": "2026-12-02",
-      "url": "https://www.arbeitnow.nl/jobs/companies/interactivated-solutions/senior-ai-native-full-stack-developer-java-spring-boot-vuejs-i-remote-within-europe-groningen-192855",
+      "url": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/remote-senior-leading-software-engineer-fintech-berlin-499435",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior AI-Native Full-Stack Developer - .NET (C#) + React I Remote within Europe",
-      "company": "Interactivated Solutions",
-      "role_group": "AI / ML",
-      "location": "Groningen",
+      "title": "Senior Software Engineer",
+      "company": "Sothebys",
+      "role_group": "Engineering",
+      "location": "London / Remote",
       "salary": "Not specified",
-      "tags": "Remote, Software Development",
+      "tags": "Software Development Engineering",
       "published_at": "2026-12-02",
-      "url": "https://www.arbeitnow.nl/jobs/companies/interactivated-solutions/senior-ai-native-full-stack-developer-net-c-react-i-remote-within-europe-groningen-309844",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior AI-Native Full-Stack Developer - Python + React I Remote within Europe",
-      "company": "Interactivated Solutions",
-      "role_group": "AI / ML",
-      "location": "Groningen",
-      "salary": "Not specified",
-      "tags": "Remote, Software Development",
-      "published_at": "2026-12-02",
-      "url": "https://www.arbeitnow.nl/jobs/companies/interactivated-solutions/senior-ai-native-full-stack-developer-python-react-i-remote-within-europe-groningen-104733",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sothebys/remote-senior-software-engineer-217095",
       "source": "Arbeitnow"
     },
     {
@@ -66,105 +55,6 @@
       "tags": "Remote, Project Management",
       "published_at": "2026-12-01",
       "url": "https://www.arbeitnow.com/jobs/companies/pennylane-sas/projektmanagerin-kanzlei-digitalisierung-software-einfuhrung-berlin-190031",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Vertriebsprofi (m/w/d) Süddeutschland sowie DACH-Region",
-      "company": "Lehmann-UMT GmbH",
-      "role_group": "Engineering",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, Sales Engineer",
-      "published_at": "2026-12-01",
-      "url": "https://www.arbeitnow.com/jobs/companies/lehmann-umt-gmbh/vertriebsprofi-suddeutschland-sowie-dach-region-berlin-260559",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Lead AI Engineer (m/w/d) – Remote",
-      "company": "MAIA",
-      "role_group": "AI / ML",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, Data Scientist",
-      "published_at": "2026-12-01",
-      "url": "https://www.arbeitnow.com/jobs/companies/maia/lead-ai-engineer-remote-berlin-326051",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "(Senior) Product Engineer – AI (m/f/d) – Remote",
-      "company": "MAIA",
-      "role_group": "AI / ML",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, Software Development",
-      "published_at": "2026-12-01",
-      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-387706",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "(Senior) Software Engineer – AI (m/f/d) – Remote",
-      "company": "MAIA",
-      "role_group": "AI / ML",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, Software Development",
-      "published_at": "2026-12-01",
-      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-371385",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "(Senior) AI Engineer (m/f/d) – Remote",
-      "company": "MAIA",
-      "role_group": "AI / ML",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, Data Scientist",
-      "published_at": "2026-12-01",
-      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-356875",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Backend Engineer – Platform & Reliability",
-      "company": "Maesn",
-      "role_group": "DevOps / Cloud",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, System and Network Administration",
-      "published_at": "2026-12-01",
-      "url": "https://www.arbeitnow.com/jobs/companies/maesn/senior-backend-engineer-platform-reliability-berlin-285741",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Junior IT-Berater (m/w/d) – Daten & Business Intelligence",
-      "company": "wayunit GmbH",
-      "role_group": "Data",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, Data Processing, Data Engineer",
-      "published_at": "2026-12-01",
-      "url": "https://www.arbeitnow.com/jobs/companies/wayunit-gmbh/junior-it-berater-daten-business-intelligence-berlin-174355",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Data Analyst - Fraud",
-      "company": "Moniepoint",
-      "role_group": "Engineering",
-      "location": "Remote",
-      "salary": "Not specified",
-      "tags": "Banking Operations",
-      "published_at": "2026-12-01",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/moniepoint/remote-senior-data-analyst-fraud-48798",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Technical Lead / Head of Engineering",
-      "company": "GP Triage",
-      "role_group": "Engineering",
-      "location": "London",
-      "salary": "Not specified",
-      "tags": "Remote, Software Development",
-      "published_at": "2026-12-01",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gp-triage/technical-lead-head-of-engineering-london-290716",
       "source": "Arbeitnow"
     },
     {

@@ -1,7 +1,7 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--02T01%3A28%3A36Z-brightgreen?style=flat-square)
-![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-30-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--02T07%3A59%3A38Z-brightgreen?style=flat-square)
+![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-20-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Twice-daily auto-updated board of verified remote software engineering, AI/ML, DevOps, and developer jobs.**
@@ -9,25 +9,15 @@
 🌐 **Searchable Job Board:** [https://oneforallhub.github.io/daily-remote-tech-jobs/](https://oneforallhub.github.io/daily-remote-tech-jobs/)
 📦 **JSON:** [`data/jobs.json`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.json) · **CSV:** [`data/jobs.csv`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.csv)
 
-## Latest Remote Tech Openings (30)
+## Latest Remote Tech Openings (20)
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Senior AI-Native Full-Stack Developer - Java (Spring B…](https://www.arbeitnow.nl/jobs/companies/interactivated-solutions/senior-ai-native-full-stack-developer-java-spring-boot-vuejs-i-remote-within-europe-groningen-192855) | Interactivated Solutions | `AI / ML` | Groningen | Not specified | 2026-12-02 |
-| [Senior AI-Native Full-Stack Developer - .NET (C#) + Re…](https://www.arbeitnow.nl/jobs/companies/interactivated-solutions/senior-ai-native-full-stack-developer-net-c-react-i-remote-within-europe-groningen-309844) | Interactivated Solutions | `AI / ML` | Groningen | Not specified | 2026-12-02 |
-| [Senior AI-Native Full-Stack Developer - Python + React…](https://www.arbeitnow.nl/jobs/companies/interactivated-solutions/senior-ai-native-full-stack-developer-python-react-i-remote-within-europe-groningen-104733) | Interactivated Solutions | `AI / ML` | Groningen | Not specified | 2026-12-02 |
+| [Senior/Leading Software Engineer (fintech)](https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/remote-senior-leading-software-engineer-fintech-berlin-499435) | TechBiz Global GmbH | `Engineering` | Remote job | Not specified | 2026-12-02 |
+| [Senior Software Engineer](https://www.arbeitnow.co.uk/jobs/companies/sothebys/remote-senior-software-engineer-217095) | Sothebys | `Engineering` | London / Remote | Not specified | 2026-12-02 |
 | [Senior Frontend Developer](https://www.arbeitnow.com/jobs/companies/divio/remote-senior-frontend-developer-germany-74151) | Divio | `Frontend` | Germany | Not specified | 2026-12-01 |
 | [Junior Influencer Manager (m/w/d) – AI-native \| E-Com…](https://www.arbeitnow.com/jobs/companies/skinbro-gmbh/junior-influencer-manager-ai-native-e-commerce-remote-hamburg-36316) | SKINBRO GmbH | `AI / ML` | Hamburg | Not specified | 2026-12-01 |
 | [Projektmanager:in Kanzlei-Digitalisierung & Software-E…](https://www.arbeitnow.com/jobs/companies/pennylane-sas/projektmanagerin-kanzlei-digitalisierung-software-einfuhrung-berlin-190031) | Pennylane SAS | `Engineering` | Berlin | Not specified | 2026-12-01 |
-| [Vertriebsprofi (m/w/d) Süddeutschland sowie DACH-Region](https://www.arbeitnow.com/jobs/companies/lehmann-umt-gmbh/vertriebsprofi-suddeutschland-sowie-dach-region-berlin-260559) | Lehmann-UMT GmbH | `Engineering` | Berlin | Not specified | 2026-12-01 |
-| [Lead AI Engineer (m/w/d) – Remote](https://www.arbeitnow.com/jobs/companies/maia/lead-ai-engineer-remote-berlin-326051) | MAIA | `AI / ML` | Berlin | Not specified | 2026-12-01 |
-| [(Senior) Product Engineer – AI (m/f/d) – Remote](https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-387706) | MAIA | `AI / ML` | Berlin | Not specified | 2026-12-01 |
-| [(Senior) Software Engineer – AI (m/f/d) – Remote](https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-371385) | MAIA | `AI / ML` | Berlin | Not specified | 2026-12-01 |
-| [(Senior) AI Engineer (m/f/d) – Remote](https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-356875) | MAIA | `AI / ML` | Berlin | Not specified | 2026-12-01 |
-| [Senior Backend Engineer – Platform & Reliability](https://www.arbeitnow.com/jobs/companies/maesn/senior-backend-engineer-platform-reliability-berlin-285741) | Maesn | `DevOps / Cloud` | Berlin | Not specified | 2026-12-01 |
-| [Junior IT-Berater (m/w/d) – Daten & Business Intellige…](https://www.arbeitnow.com/jobs/companies/wayunit-gmbh/junior-it-berater-daten-business-intelligence-berlin-174355) | wayunit GmbH | `Data` | Berlin | Not specified | 2026-12-01 |
-| [Senior Data Analyst - Fraud](https://www.arbeitnow.co.uk/jobs/companies/moniepoint/remote-senior-data-analyst-fraud-48798) | Moniepoint | `Engineering` | Remote | Not specified | 2026-12-01 |
-| [Technical Lead / Head of Engineering](https://www.arbeitnow.co.uk/jobs/companies/gp-triage/technical-lead-head-of-engineering-london-290716) | GP Triage | `Engineering` | London | Not specified | 2026-12-01 |
 | [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) | Fluence International, Inc. | `DevOps / Cloud` | Worldwide | $3.5k–$5k/month | 2026-11-29 |
 | [Produktspezialist:in (German-speaking)](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) | Creative Force | `AI / ML` | Europe, EMEA, Germany,… | Not specified | 2026-11-25 |
 | [WordPress Theme & Plugin Developer](https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179) | Steward Web Development | `Full-Stack` | Americas, LATAM, Canada… | $57K - $67K | 2026-11-24 |
