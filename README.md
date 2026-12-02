@@ -1,7 +1,7 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--02T13%3A44%3A06Z-brightgreen?style=flat-square)
-![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-27-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--02T19%3A43%3A00Z-brightgreen?style=flat-square)
+![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-29-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Twice-daily auto-updated board of verified remote software engineering, AI/ML, DevOps, and developer jobs.**
@@ -9,21 +9,23 @@
 🌐 **Searchable Job Board:** [https://oneforallhub.github.io/daily-remote-tech-jobs/](https://oneforallhub.github.io/daily-remote-tech-jobs/)
 📦 **JSON:** [`data/jobs.json`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.json) · **CSV:** [`data/jobs.csv`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.csv)
 
-## Latest Remote Tech Openings (27)
+## Latest Remote Tech Openings (29)
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Senior Business Analyst / Requirements Engineer (m/w/d)](https://www.arbeitnow.com/jobs/companies/auralis-group/senior-business-analyst-requirements-engineer-berlin-308978) | Auralis Group | `Engineering` | Berlin | Not specified | 2026-12-02 |
-| [Account Executive, Sales Specialist (Cloud) - DACH](https://www.arbeitnow.com/jobs/companies/rubrik/remote-account-executive-sales-specialist-cloud-dach-478895) | Rubrik | `DevOps / Cloud` | Remote | Not specified | 2026-12-02 |
-| [Senior Engineer Datenmigration (m/w/d) – Informatica &…](https://www.arbeitnow.com/jobs/companies/callista-group-ag/remote-senior-engineer-datenmigration-informatica-oracle-pl-sql-frankfurt-42657) | Callista Group AG | `Data` | Remote job | Not specified | 2026-12-02 |
-| [Senior Engineer Workflow-Migration (m/w/d) – Informati…](https://www.arbeitnow.com/jobs/companies/callista-group-ag/remote-senior-engineer-workflow-migration-informatica-automic-frankfurt-26364) | Callista Group AG | `Engineering` | Remote job | Not specified | 2026-12-02 |
-| [Senior SAP Analytics & AI Consultant (m/w/d)](https://www.arbeitnow.com/jobs/companies/promantis-gmbh/senior-sap-analytics-ai-consultant-berlin-257730) | promantis GmbH | `AI / ML` | Berlin | Not specified | 2026-12-02 |
-| [Consultant HR Digitalisierung (m/w/d)](https://www.arbeitnow.com/jobs/companies/dignativex/consultant-hr-digitalisierung-kriftel-310578) | DignativeX | `Engineering` | Kriftel | Not specified | 2026-12-02 |
-| [Senior Software Testautomatisierer (m/w/d) mit Karrier…](https://www.arbeitnow.com/jobs/companies/auralis-group/senior-software-testautomatisierer-mit-karriereambitionen-berlin-85393) | Auralis Group | `Engineering` | Berlin | Not specified | 2026-12-02 |
-| [Senior DevOps Softwareentwickler/in mit Karriereambiti…](https://www.arbeitnow.com/jobs/companies/auralis-group/senior-devops-softwareentwickler-in-mit-karriereambitionen-jetzt-mit-uns-voll-durchstarten-berlin-136667) | Auralis Group | `DevOps / Cloud` | Berlin | Not specified | 2026-12-02 |
-| [Java Softwareentwickler/in mit Karriereambitionen - je…](https://www.arbeitnow.com/jobs/companies/auralis-group/java-softwareentwickler-in-mit-karriereambitionen-jetzt-mit-uns-voll-durchstarten-berlin-349915) | Auralis Group | `Backend` | Berlin | Not specified | 2026-12-02 |
-| [Senior/Leading Software Engineer (fintech)](https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/remote-senior-leading-software-engineer-fintech-berlin-499435) | TechBiz Global GmbH | `Engineering` | Remote job | Not specified | 2026-12-02 |
-| [Senior Software Engineer](https://www.arbeitnow.co.uk/jobs/companies/sothebys/remote-senior-software-engineer-217095) | Sothebys | `Engineering` | London / Remote | Not specified | 2026-12-02 |
+| [Engineering Manager EU/UK (m/f/x)](https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-engineering-manager-eu-uk-berlin-146821) | Makersite GmbH | `Engineering` | Remote job | Not specified | 2026-12-02 |
+| [Senior Online Client Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-online-client-engineer-247928) | Companion Group Ltd | `Engineering` | Remote job | Not specified | 2026-12-02 |
+| [Senior Network Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-network-engineer-231816) | Companion Group Ltd | `Engineering` | Remote job | Not specified | 2026-12-02 |
+| [Web Developer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-web-developer-345008) | Companion Group Ltd | `Engineering` | Remote job | Not specified | 2026-12-02 |
+| [Senior Backend Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-backend-engineer-382224) | Companion Group Ltd | `Backend` | Remote job | Not specified | 2026-12-02 |
+| [Senior Game Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-game-engineer-463052) | Companion Group Ltd | `Engineering` | Remote job | Not specified | 2026-12-02 |
+| [Senior AI Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-ai-engineer-24424) | Companion Group Ltd | `AI / ML` | Remote job | Not specified | 2026-12-02 |
+| [Senior Tools Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-tools-engineer-215700) | Companion Group Ltd | `Engineering` | Remote job | Not specified | 2026-12-02 |
+| [Senior Animation Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-animation-engineer-149743) | Companion Group Ltd | `Engineering` | Remote job | Not specified | 2026-12-02 |
+| [Senior UI Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-ui-engineer-240740) | Companion Group Ltd | `Frontend` | Remote job | Not specified | 2026-12-02 |
+| [Lead QA Engineer](https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-qa-engineer-458942) | Akersystems | `Engineering` | Remote/Home Based | Not specified | 2026-12-02 |
+| [Lead Data Analyst](https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-analyst-318569) | Akersystems | `Engineering` | Remote/Home Based | Not specified | 2026-12-02 |
+| [Principal Product Security Engineer](https://www.arbeitnow.nl/jobs/companies/tellent/remote-principal-product-security-engineer-amsterdam-451972) | Tellent | `Engineering` | Remote job | Not specified | 2026-12-02 |
 | [Principal Infrastructure Engineer](https://www.arbeitnow.nl/jobs/companies/sezzle/remote-principal-infrastructure-engineer-317438) | Sezzle | `DevOps / Cloud` | Remote | Not specified | 2026-12-02 |
 | [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) | Fluence International, Inc. | `DevOps / Cloud` | Worldwide | $3.5k–$5k/month | 2026-11-29 |
 | [Produktspezialist:in (German-speaking)](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) | Creative Force | `AI / ML` | Europe, EMEA, Germany,… | Not specified | 2026-11-25 |
