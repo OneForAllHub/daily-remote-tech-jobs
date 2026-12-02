@@ -1,7 +1,106 @@
 {
-  "updated_at": "2026-12-02T07:59:38Z",
-  "count": 20,
+  "updated_at": "2026-12-02T13:44:06Z",
+  "count": 27,
   "jobs": [
+    {
+      "title": "Senior Business Analyst / Requirements Engineer (m/w/d)",
+      "company": "Auralis Group",
+      "role_group": "Engineering",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Consulting, Engineering",
+      "published_at": "2026-12-02",
+      "url": "https://www.arbeitnow.com/jobs/companies/auralis-group/senior-business-analyst-requirements-engineer-berlin-308978",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Account Executive, Sales Specialist (Cloud) - DACH",
+      "company": "Rubrik",
+      "role_group": "DevOps / Cloud",
+      "location": "Remote",
+      "salary": "Not specified",
+      "tags": "Sales",
+      "published_at": "2026-12-02",
+      "url": "https://www.arbeitnow.com/jobs/companies/rubrik/remote-account-executive-sales-specialist-cloud-dach-478895",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Engineer Datenmigration (m/w/d) – Informatica & Oracle/PL-SQL",
+      "company": "Callista Group AG",
+      "role_group": "Data",
+      "location": "Remote job",
+      "salary": "Not specified",
+      "tags": "Engineering, Remote",
+      "published_at": "2026-12-02",
+      "url": "https://www.arbeitnow.com/jobs/companies/callista-group-ag/remote-senior-engineer-datenmigration-informatica-oracle-pl-sql-frankfurt-42657",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Engineer Workflow-Migration (m/w/d) – Informatica & Automic",
+      "company": "Callista Group AG",
+      "role_group": "Engineering",
+      "location": "Remote job",
+      "salary": "Not specified",
+      "tags": "Engineering, Remote",
+      "published_at": "2026-12-02",
+      "url": "https://www.arbeitnow.com/jobs/companies/callista-group-ag/remote-senior-engineer-workflow-migration-informatica-automic-frankfurt-26364",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior SAP Analytics & AI Consultant (m/w/d)",
+      "company": "promantis GmbH",
+      "role_group": "AI / ML",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Business Intelligence",
+      "published_at": "2026-12-02",
+      "url": "https://www.arbeitnow.com/jobs/companies/promantis-gmbh/senior-sap-analytics-ai-consultant-berlin-257730",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Consultant HR Digitalisierung (m/w/d)",
+      "company": "DignativeX",
+      "role_group": "Engineering",
+      "location": "Kriftel",
+      "salary": "Not specified",
+      "tags": "Remote, Consulting, Engineering",
+      "published_at": "2026-12-02",
+      "url": "https://www.arbeitnow.com/jobs/companies/dignativex/consultant-hr-digitalisierung-kriftel-310578",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Software Testautomatisierer (m/w/d) mit Karriereambitionen",
+      "company": "Auralis Group",
+      "role_group": "Engineering",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Quality Assurance, Inspection",
+      "published_at": "2026-12-02",
+      "url": "https://www.arbeitnow.com/jobs/companies/auralis-group/senior-software-testautomatisierer-mit-karriereambitionen-berlin-85393",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior DevOps Softwareentwickler/in mit Karriereambitionen - jetzt mit uns voll durchstarten!",
+      "company": "Auralis Group",
+      "role_group": "DevOps / Cloud",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, System and Network Administration",
+      "published_at": "2026-12-02",
+      "url": "https://www.arbeitnow.com/jobs/companies/auralis-group/senior-devops-softwareentwickler-in-mit-karriereambitionen-jetzt-mit-uns-voll-durchstarten-berlin-136667",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Java Softwareentwickler/in mit Karriereambitionen - jetzt mit uns voll durchstarten!",
+      "company": "Auralis Group",
+      "role_group": "Backend",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Software Development",
+      "published_at": "2026-12-02",
+      "url": "https://www.arbeitnow.com/jobs/companies/auralis-group/java-softwareentwickler-in-mit-karriereambitionen-jetzt-mit-uns-voll-durchstarten-berlin-349915",
+      "source": "Arbeitnow"
+    },
     {
       "title": "Senior/Leading Software Engineer (fintech)",
       "company": "TechBiz Global GmbH",
@@ -25,36 +124,14 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Frontend Developer",
-      "company": "Divio",
-      "role_group": "Frontend",
-      "location": "Germany",
+      "title": "Principal Infrastructure Engineer",
+      "company": "Sezzle",
+      "role_group": "DevOps / Cloud",
+      "location": "Remote",
       "salary": "Not specified",
-      "tags": "Engineering, Computer Software, Remote",
-      "published_at": "2026-12-01",
-      "url": "https://www.arbeitnow.com/jobs/companies/divio/remote-senior-frontend-developer-germany-74151",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Junior Influencer Manager (m/w/d) – AI-native | E-Commerce, Remote",
-      "company": "SKINBRO GmbH",
-      "role_group": "AI / ML",
-      "location": "Hamburg",
-      "salary": "Not specified",
-      "tags": "Remote, Social Media Manager",
-      "published_at": "2026-12-01",
-      "url": "https://www.arbeitnow.com/jobs/companies/skinbro-gmbh/junior-influencer-manager-ai-native-e-commerce-remote-hamburg-36316",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Projektmanager:in Kanzlei-Digitalisierung & Software-Einführung (m/w/d)",
-      "company": "Pennylane SAS",
-      "role_group": "Engineering",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, Project Management",
-      "published_at": "2026-12-01",
-      "url": "https://www.arbeitnow.com/jobs/companies/pennylane-sas/projektmanagerin-kanzlei-digitalisierung-software-einfuhrung-berlin-190031",
+      "tags": "DV-Development",
+      "published_at": "2026-12-02",
+      "url": "https://www.arbeitnow.nl/jobs/companies/sezzle/remote-principal-infrastructure-engineer-317438",
       "source": "Arbeitnow"
     },
     {

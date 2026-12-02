@@ -1,7 +1,7 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--02T07%3A59%3A38Z-brightgreen?style=flat-square)
-![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-20-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--02T13%3A44%3A06Z-brightgreen?style=flat-square)
+![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-27-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Twice-daily auto-updated board of verified remote software engineering, AI/ML, DevOps, and developer jobs.**
@@ -9,15 +9,22 @@
 🌐 **Searchable Job Board:** [https://oneforallhub.github.io/daily-remote-tech-jobs/](https://oneforallhub.github.io/daily-remote-tech-jobs/)
 📦 **JSON:** [`data/jobs.json`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.json) · **CSV:** [`data/jobs.csv`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.csv)
 
-## Latest Remote Tech Openings (20)
+## Latest Remote Tech Openings (27)
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Senior Business Analyst / Requirements Engineer (m/w/d)](https://www.arbeitnow.com/jobs/companies/auralis-group/senior-business-analyst-requirements-engineer-berlin-308978) | Auralis Group | `Engineering` | Berlin | Not specified | 2026-12-02 |
+| [Account Executive, Sales Specialist (Cloud) - DACH](https://www.arbeitnow.com/jobs/companies/rubrik/remote-account-executive-sales-specialist-cloud-dach-478895) | Rubrik | `DevOps / Cloud` | Remote | Not specified | 2026-12-02 |
+| [Senior Engineer Datenmigration (m/w/d) – Informatica &…](https://www.arbeitnow.com/jobs/companies/callista-group-ag/remote-senior-engineer-datenmigration-informatica-oracle-pl-sql-frankfurt-42657) | Callista Group AG | `Data` | Remote job | Not specified | 2026-12-02 |
+| [Senior Engineer Workflow-Migration (m/w/d) – Informati…](https://www.arbeitnow.com/jobs/companies/callista-group-ag/remote-senior-engineer-workflow-migration-informatica-automic-frankfurt-26364) | Callista Group AG | `Engineering` | Remote job | Not specified | 2026-12-02 |
+| [Senior SAP Analytics & AI Consultant (m/w/d)](https://www.arbeitnow.com/jobs/companies/promantis-gmbh/senior-sap-analytics-ai-consultant-berlin-257730) | promantis GmbH | `AI / ML` | Berlin | Not specified | 2026-12-02 |
+| [Consultant HR Digitalisierung (m/w/d)](https://www.arbeitnow.com/jobs/companies/dignativex/consultant-hr-digitalisierung-kriftel-310578) | DignativeX | `Engineering` | Kriftel | Not specified | 2026-12-02 |
+| [Senior Software Testautomatisierer (m/w/d) mit Karrier…](https://www.arbeitnow.com/jobs/companies/auralis-group/senior-software-testautomatisierer-mit-karriereambitionen-berlin-85393) | Auralis Group | `Engineering` | Berlin | Not specified | 2026-12-02 |
+| [Senior DevOps Softwareentwickler/in mit Karriereambiti…](https://www.arbeitnow.com/jobs/companies/auralis-group/senior-devops-softwareentwickler-in-mit-karriereambitionen-jetzt-mit-uns-voll-durchstarten-berlin-136667) | Auralis Group | `DevOps / Cloud` | Berlin | Not specified | 2026-12-02 |
+| [Java Softwareentwickler/in mit Karriereambitionen - je…](https://www.arbeitnow.com/jobs/companies/auralis-group/java-softwareentwickler-in-mit-karriereambitionen-jetzt-mit-uns-voll-durchstarten-berlin-349915) | Auralis Group | `Backend` | Berlin | Not specified | 2026-12-02 |
 | [Senior/Leading Software Engineer (fintech)](https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/remote-senior-leading-software-engineer-fintech-berlin-499435) | TechBiz Global GmbH | `Engineering` | Remote job | Not specified | 2026-12-02 |
 | [Senior Software Engineer](https://www.arbeitnow.co.uk/jobs/companies/sothebys/remote-senior-software-engineer-217095) | Sothebys | `Engineering` | London / Remote | Not specified | 2026-12-02 |
-| [Senior Frontend Developer](https://www.arbeitnow.com/jobs/companies/divio/remote-senior-frontend-developer-germany-74151) | Divio | `Frontend` | Germany | Not specified | 2026-12-01 |
-| [Junior Influencer Manager (m/w/d) – AI-native \| E-Com…](https://www.arbeitnow.com/jobs/companies/skinbro-gmbh/junior-influencer-manager-ai-native-e-commerce-remote-hamburg-36316) | SKINBRO GmbH | `AI / ML` | Hamburg | Not specified | 2026-12-01 |
-| [Projektmanager:in Kanzlei-Digitalisierung & Software-E…](https://www.arbeitnow.com/jobs/companies/pennylane-sas/projektmanagerin-kanzlei-digitalisierung-software-einfuhrung-berlin-190031) | Pennylane SAS | `Engineering` | Berlin | Not specified | 2026-12-01 |
+| [Principal Infrastructure Engineer](https://www.arbeitnow.nl/jobs/companies/sezzle/remote-principal-infrastructure-engineer-317438) | Sezzle | `DevOps / Cloud` | Remote | Not specified | 2026-12-02 |
 | [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) | Fluence International, Inc. | `DevOps / Cloud` | Worldwide | $3.5k–$5k/month | 2026-11-29 |
 | [Produktspezialist:in (German-speaking)](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) | Creative Force | `AI / ML` | Europe, EMEA, Germany,… | Not specified | 2026-11-25 |
 | [WordPress Theme & Plugin Developer](https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179) | Steward Web Development | `Full-Stack` | Americas, LATAM, Canada… | $57K - $67K | 2026-11-24 |
