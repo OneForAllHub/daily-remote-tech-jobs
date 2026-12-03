@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-03T01:50:01Z",
+  "updated_at": "2026-12-03T08:02:35Z",
   "count": 22,
   "jobs": [
+    {
+      "title": "AI Platform Engineer (m/w/d)",
+      "company": "ANGEHEUERT GmbH",
+      "role_group": "AI / ML",
+      "location": "Homeoffice",
+      "salary": "Not specified",
+      "tags": "IT, Remote",
+      "published_at": "2026-12-03",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-ai-platform-engineer-koln-255466",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Engagement Manager Data & AI Solutions (m/w/d)",
+      "company": "Rewire",
+      "role_group": "AI / ML",
+      "location": "Remote job",
+      "salary": "Not specified",
+      "tags": "Data Science, Remote",
+      "published_at": "2026-12-03",
+      "url": "https://www.arbeitnow.com/jobs/companies/rewire/remote-engagement-manager-data-ai-solutions-heidelberg-109390",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "(Senior) Sales Manager - Cloud Solutions (UK&I)",
+      "company": "Impossiblecloud",
+      "role_group": "DevOps / Cloud",
+      "location": "Remote EU",
+      "salary": "Not specified",
+      "tags": "Sales",
+      "published_at": "2026-12-03",
+      "url": "https://www.arbeitnow.com/jobs/companies/impossiblecloud/remote-senior-sales-manager-cloud-solutions-uki-148025",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Software Engineer, Infrastructure",
+      "company": "Griffin",
+      "role_group": "DevOps / Cloud",
+      "location": "London or remote within the UK",
+      "salary": "Not specified",
+      "tags": "Engineering",
+      "published_at": "2026-12-03",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/griffin/software-engineer-infrastructure-london-325090",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "CAD Implementation / Application Support Engineer (Public Safety)",
+      "company": "Intetics 2",
+      "role_group": "Engineering",
+      "location": "Switzerland",
+      "salary": "Not specified",
+      "tags": "Information Technology and Services, Remote",
+      "published_at": "2026-12-03",
+      "url": "https://www.arbeitnow.ch/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-switzerland-17348",
+      "source": "Arbeitnow"
+    },
     {
       "title": "Backend Engineer",
       "company": "Duna",
@@ -22,61 +77,6 @@
       "tags": "Engineering",
       "published_at": "2026-12-03",
       "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-senior-infrastructure-security-engineer-289993",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "AI-Editor / Creator in Voll- oder Teilzeit",
-      "company": "Contentshark GbR",
-      "role_group": "AI / ML",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, Social Media Manager",
-      "published_at": "2026-12-02",
-      "url": "https://www.arbeitnow.com/jobs/companies/contentshark-gbr/ai-editor-creator-in-voll-oder-teilzeit-berlin-442824",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Security Research Engineer",
-      "company": "Artemis",
-      "role_group": "Engineering",
-      "location": "Remote",
-      "salary": "Not specified",
-      "tags": "Engineering",
-      "published_at": "2026-12-02",
-      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-security-research-engineer-17910",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Detection Engineer",
-      "company": "Artemis",
-      "role_group": "Engineering",
-      "location": "Remote",
-      "salary": "Not specified",
-      "tags": "Engineering",
-      "published_at": "2026-12-02",
-      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-detection-engineer-3698",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Principal Platform Engineer (m/w/d)",
-      "company": "shopware AG",
-      "role_group": "DevOps / Cloud",
-      "location": "Homeoffice",
-      "salary": "Not specified",
-      "tags": "Product, Remote",
-      "published_at": "2026-12-02",
-      "url": "https://www.arbeitnow.com/jobs/companies/shopware-ag/remote-principal-platform-engineer-schoppingen-423886",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Java & Algorithms Software Engineer",
-      "company": "Searoutes",
-      "role_group": "AI / ML",
-      "location": "France",
-      "salary": "Not specified",
-      "tags": "Logistics and Supply Chain, Remote",
-      "published_at": "2026-12-02",
-      "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165",
       "source": "Arbeitnow"
     },
     {

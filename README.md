@@ -1,6 +1,6 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--03T01%3A50%3A01Z-brightgreen?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--03T08%3A02%3A35Z-brightgreen?style=flat-square)
 ![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-22-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
@@ -13,13 +13,13 @@
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [AI Platform Engineer (m/w/d)](https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-ai-platform-engineer-koln-255466) | ANGEHEUERT GmbH | `AI / ML` | Homeoffice | Not specified | 2026-12-03 |
+| [Engagement Manager Data & AI Solutions (m/w/d)](https://www.arbeitnow.com/jobs/companies/rewire/remote-engagement-manager-data-ai-solutions-heidelberg-109390) | Rewire | `AI / ML` | Remote job | Not specified | 2026-12-03 |
+| [(Senior) Sales Manager - Cloud Solutions (UK&I)](https://www.arbeitnow.com/jobs/companies/impossiblecloud/remote-senior-sales-manager-cloud-solutions-uki-148025) | Impossiblecloud | `DevOps / Cloud` | Remote EU | Not specified | 2026-12-03 |
+| [Software Engineer, Infrastructure](https://www.arbeitnow.co.uk/jobs/companies/griffin/software-engineer-infrastructure-london-325090) | Griffin | `DevOps / Cloud` | London or remote within… | Not specified | 2026-12-03 |
+| [CAD Implementation / Application Support Engineer (Pub…](https://www.arbeitnow.ch/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-switzerland-17348) | Intetics 2 | `Engineering` | Switzerland | Not specified | 2026-12-03 |
 | [Backend Engineer](https://www.arbeitnow.nl/jobs/companies/duna/remote-backend-engineer-330980) | Duna | `Backend` | Remote (Europe) | Not specified | 2026-12-03 |
 | [(Senior) Infrastructure & Security Engineer](https://www.arbeitnow.nl/jobs/companies/duna/remote-senior-infrastructure-security-engineer-289993) | Duna | `DevOps / Cloud` | Remote (Europe) | Not specified | 2026-12-03 |
-| [AI-Editor / Creator in Voll- oder Teilzeit](https://www.arbeitnow.com/jobs/companies/contentshark-gbr/ai-editor-creator-in-voll-oder-teilzeit-berlin-442824) | Contentshark GbR | `AI / ML` | Berlin | Not specified | 2026-12-02 |
-| [Security Research Engineer](https://www.arbeitnow.com/jobs/companies/artemis/remote-security-research-engineer-17910) | Artemis | `Engineering` | Remote | Not specified | 2026-12-02 |
-| [Detection Engineer](https://www.arbeitnow.com/jobs/companies/artemis/remote-detection-engineer-3698) | Artemis | `Engineering` | Remote | Not specified | 2026-12-02 |
-| [Principal Platform Engineer (m/w/d)](https://www.arbeitnow.com/jobs/companies/shopware-ag/remote-principal-platform-engineer-schoppingen-423886) | shopware AG | `DevOps / Cloud` | Homeoffice | Not specified | 2026-12-02 |
-| [Senior Java & Algorithms Software Engineer](https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165) | Searoutes | `AI / ML` | France | Not specified | 2026-12-02 |
 | [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) | Fluence International, Inc. | `DevOps / Cloud` | Worldwide | $3.5k–$5k/month | 2026-11-29 |
 | [Produktspezialist:in (German-speaking)](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) | Creative Force | `AI / ML` | Europe, EMEA, Germany,… | Not specified | 2026-11-25 |
 | [WordPress Theme & Plugin Developer](https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179) | Steward Web Development | `Full-Stack` | Americas, LATAM, Canada… | $57K - $67K | 2026-11-24 |
