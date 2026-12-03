@@ -1,7 +1,7 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--02T19%3A43%3A00Z-brightgreen?style=flat-square)
-![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-29-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--03T01%3A50%3A01Z-brightgreen?style=flat-square)
+![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-22-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Twice-daily auto-updated board of verified remote software engineering, AI/ML, DevOps, and developer jobs.**
@@ -9,24 +9,17 @@
 🌐 **Searchable Job Board:** [https://oneforallhub.github.io/daily-remote-tech-jobs/](https://oneforallhub.github.io/daily-remote-tech-jobs/)
 📦 **JSON:** [`data/jobs.json`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.json) · **CSV:** [`data/jobs.csv`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.csv)
 
-## Latest Remote Tech Openings (29)
+## Latest Remote Tech Openings (22)
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Engineering Manager EU/UK (m/f/x)](https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-engineering-manager-eu-uk-berlin-146821) | Makersite GmbH | `Engineering` | Remote job | Not specified | 2026-12-02 |
-| [Senior Online Client Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-online-client-engineer-247928) | Companion Group Ltd | `Engineering` | Remote job | Not specified | 2026-12-02 |
-| [Senior Network Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-network-engineer-231816) | Companion Group Ltd | `Engineering` | Remote job | Not specified | 2026-12-02 |
-| [Web Developer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-web-developer-345008) | Companion Group Ltd | `Engineering` | Remote job | Not specified | 2026-12-02 |
-| [Senior Backend Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-backend-engineer-382224) | Companion Group Ltd | `Backend` | Remote job | Not specified | 2026-12-02 |
-| [Senior Game Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-game-engineer-463052) | Companion Group Ltd | `Engineering` | Remote job | Not specified | 2026-12-02 |
-| [Senior AI Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-ai-engineer-24424) | Companion Group Ltd | `AI / ML` | Remote job | Not specified | 2026-12-02 |
-| [Senior Tools Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-tools-engineer-215700) | Companion Group Ltd | `Engineering` | Remote job | Not specified | 2026-12-02 |
-| [Senior Animation Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-animation-engineer-149743) | Companion Group Ltd | `Engineering` | Remote job | Not specified | 2026-12-02 |
-| [Senior UI Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-ui-engineer-240740) | Companion Group Ltd | `Frontend` | Remote job | Not specified | 2026-12-02 |
-| [Lead QA Engineer](https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-qa-engineer-458942) | Akersystems | `Engineering` | Remote/Home Based | Not specified | 2026-12-02 |
-| [Lead Data Analyst](https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-analyst-318569) | Akersystems | `Engineering` | Remote/Home Based | Not specified | 2026-12-02 |
-| [Principal Product Security Engineer](https://www.arbeitnow.nl/jobs/companies/tellent/remote-principal-product-security-engineer-amsterdam-451972) | Tellent | `Engineering` | Remote job | Not specified | 2026-12-02 |
-| [Principal Infrastructure Engineer](https://www.arbeitnow.nl/jobs/companies/sezzle/remote-principal-infrastructure-engineer-317438) | Sezzle | `DevOps / Cloud` | Remote | Not specified | 2026-12-02 |
+| [Backend Engineer](https://www.arbeitnow.nl/jobs/companies/duna/remote-backend-engineer-330980) | Duna | `Backend` | Remote (Europe) | Not specified | 2026-12-03 |
+| [(Senior) Infrastructure & Security Engineer](https://www.arbeitnow.nl/jobs/companies/duna/remote-senior-infrastructure-security-engineer-289993) | Duna | `DevOps / Cloud` | Remote (Europe) | Not specified | 2026-12-03 |
+| [AI-Editor / Creator in Voll- oder Teilzeit](https://www.arbeitnow.com/jobs/companies/contentshark-gbr/ai-editor-creator-in-voll-oder-teilzeit-berlin-442824) | Contentshark GbR | `AI / ML` | Berlin | Not specified | 2026-12-02 |
+| [Security Research Engineer](https://www.arbeitnow.com/jobs/companies/artemis/remote-security-research-engineer-17910) | Artemis | `Engineering` | Remote | Not specified | 2026-12-02 |
+| [Detection Engineer](https://www.arbeitnow.com/jobs/companies/artemis/remote-detection-engineer-3698) | Artemis | `Engineering` | Remote | Not specified | 2026-12-02 |
+| [Principal Platform Engineer (m/w/d)](https://www.arbeitnow.com/jobs/companies/shopware-ag/remote-principal-platform-engineer-schoppingen-423886) | shopware AG | `DevOps / Cloud` | Homeoffice | Not specified | 2026-12-02 |
+| [Senior Java & Algorithms Software Engineer](https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165) | Searoutes | `AI / ML` | France | Not specified | 2026-12-02 |
 | [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) | Fluence International, Inc. | `DevOps / Cloud` | Worldwide | $3.5k–$5k/month | 2026-11-29 |
 | [Produktspezialist:in (German-speaking)](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) | Creative Force | `AI / ML` | Europe, EMEA, Germany,… | Not specified | 2026-11-25 |
 | [WordPress Theme & Plugin Developer](https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179) | Steward Web Development | `Full-Stack` | Americas, LATAM, Canada… | $57K - $67K | 2026-11-24 |
