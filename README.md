@@ -1,7 +1,7 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--03T08%3A02%3A35Z-brightgreen?style=flat-square)
-![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-22-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--03T13%3A48%3A59Z-brightgreen?style=flat-square)
+![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-23-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Twice-daily auto-updated board of verified remote software engineering, AI/ML, DevOps, and developer jobs.**
@@ -9,17 +9,19 @@
 🌐 **Searchable Job Board:** [https://oneforallhub.github.io/daily-remote-tech-jobs/](https://oneforallhub.github.io/daily-remote-tech-jobs/)
 📦 **JSON:** [`data/jobs.json`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.json) · **CSV:** [`data/jobs.csv`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.csv)
 
-## Latest Remote Tech Openings (22)
+## Latest Remote Tech Openings (23)
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [AI Platform Engineer (m/w/d)](https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-ai-platform-engineer-koln-255466) | ANGEHEUERT GmbH | `AI / ML` | Homeoffice | Not specified | 2026-12-03 |
-| [Engagement Manager Data & AI Solutions (m/w/d)](https://www.arbeitnow.com/jobs/companies/rewire/remote-engagement-manager-data-ai-solutions-heidelberg-109390) | Rewire | `AI / ML` | Remote job | Not specified | 2026-12-03 |
-| [(Senior) Sales Manager - Cloud Solutions (UK&I)](https://www.arbeitnow.com/jobs/companies/impossiblecloud/remote-senior-sales-manager-cloud-solutions-uki-148025) | Impossiblecloud | `DevOps / Cloud` | Remote EU | Not specified | 2026-12-03 |
-| [Software Engineer, Infrastructure](https://www.arbeitnow.co.uk/jobs/companies/griffin/software-engineer-infrastructure-london-325090) | Griffin | `DevOps / Cloud` | London or remote within… | Not specified | 2026-12-03 |
+| [Senior DevOps (m/w/d)](https://www.arbeitnow.com/jobs/companies/skoobe/senior-devops-berlin-200904) | Skoobe | `DevOps / Cloud` | Berlin | Not specified | 2026-12-03 |
+| [Software Engineer - Production Systems (all genders)](https://www.arbeitnow.com/jobs/companies/tonies/remote-software-engineer-production-systems-all-genders-458243) | Tonies | `Engineering` | Germany - Remote | Not specified | 2026-12-03 |
+| [(Senior) Engineering Manager, Infrastructure (all gend…](https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-engineering-manager-infrastructure-all-genders-berlin-185616) | Distribusion Technologies | `DevOps / Cloud` | Remote job | Not specified | 2026-12-03 |
+| [Subject Matter Expert (Lean Six Sigma and Lean/ DEVOPS…](https://www.arbeitnow.com/jobs/companies/peoplecert/remote-subject-matter-expert-lean-six-sigma-and-lean-devops-institute-germany-121570) | Peoplecert | `DevOps / Cloud` | Germany | Not specified | 2026-12-03 |
+| [Engineering Lead](https://www.arbeitnow.co.uk/jobs/companies/plannerpal/engineering-lead-london-449302) | PlannerPal | `Engineering` | London | Not specified | 2026-12-03 |
+| [Principal Engineer, OT Controls Delivery](https://www.arbeitnow.co.uk/jobs/companies/volta/principal-engineer-ot-controls-delivery-london-391984) | Volta | `Engineering` | United Kingdom - Remote | Not specified | 2026-12-03 |
+| [Staff Site Reliability Engineer](https://www.arbeitnow.fr/jobs/companies/adikteev/remote-staff-site-reliability-engineer-paris-421510) | Adikteev | `Engineering` | Remote job | Not specified | 2026-12-03 |
+| [Full Stack Software Engineer – Produktentwicklung & Ku…](https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868) | BlitzSimple SA | `Full-Stack` | Porza | Not specified | 2026-12-03 |
 | [CAD Implementation / Application Support Engineer (Pub…](https://www.arbeitnow.ch/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-switzerland-17348) | Intetics 2 | `Engineering` | Switzerland | Not specified | 2026-12-03 |
-| [Backend Engineer](https://www.arbeitnow.nl/jobs/companies/duna/remote-backend-engineer-330980) | Duna | `Backend` | Remote (Europe) | Not specified | 2026-12-03 |
-| [(Senior) Infrastructure & Security Engineer](https://www.arbeitnow.nl/jobs/companies/duna/remote-senior-infrastructure-security-engineer-289993) | Duna | `DevOps / Cloud` | Remote (Europe) | Not specified | 2026-12-03 |
 | [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) | Fluence International, Inc. | `DevOps / Cloud` | Worldwide | $3.5k–$5k/month | 2026-11-29 |
 | [Produktspezialist:in (German-speaking)](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) | Creative Force | `AI / ML` | Europe, EMEA, Germany,… | Not specified | 2026-11-25 |
 | [WordPress Theme & Plugin Developer](https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179) | Steward Web Development | `Full-Stack` | Americas, LATAM, Canada… | $57K - $67K | 2026-11-24 |
@@ -34,7 +36,6 @@
 | [Tier III Service Desk Engineer](https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045) | Unio Digital | `Engineering` | Worldwide | Not specified | 2026-11-07 |
 | [US Remote Patient Care Advocate (Customer Service)](https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168) | VXI Global Solutions | `Engineering` | USA | $25k - $35k | 2026-11-06 |
 | [Freelance Writer](https://remotive.com/remote-jobs/writing/freelance-writer-1185979) | IAPWE | `Engineering` | Worldwide | $50-$75 /hour | 2026-11-04 |
-| [Freelance Copywriter](https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306) | Coalition Technologies | `Engineering` | Worldwide | $20k -$35k | 2026-11-02 |
 
 ## Dedicated Topic & SEO Pages
 

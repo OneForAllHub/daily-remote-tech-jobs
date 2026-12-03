@@ -1,49 +1,93 @@
 {
-  "updated_at": "2026-12-03T08:02:35Z",
-  "count": 22,
+  "updated_at": "2026-12-03T13:48:59Z",
+  "count": 23,
   "jobs": [
     {
-      "title": "AI Platform Engineer (m/w/d)",
-      "company": "ANGEHEUERT GmbH",
-      "role_group": "AI / ML",
-      "location": "Homeoffice",
+      "title": "Senior DevOps (m/w/d)",
+      "company": "Skoobe",
+      "role_group": "DevOps / Cloud",
+      "location": "Berlin",
       "salary": "Not specified",
-      "tags": "IT, Remote",
+      "tags": "Remote, System and Network Administration",
       "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-ai-platform-engineer-koln-255466",
+      "url": "https://www.arbeitnow.com/jobs/companies/skoobe/senior-devops-berlin-200904",
       "source": "Arbeitnow"
     },
     {
-      "title": "Engagement Manager Data & AI Solutions (m/w/d)",
-      "company": "Rewire",
-      "role_group": "AI / ML",
+      "title": "Software Engineer - Production Systems (all genders)",
+      "company": "Tonies",
+      "role_group": "Engineering",
+      "location": "Germany - Remote",
+      "salary": "Not specified",
+      "tags": "COO",
+      "published_at": "2026-12-03",
+      "url": "https://www.arbeitnow.com/jobs/companies/tonies/remote-software-engineer-production-systems-all-genders-458243",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "(Senior) Engineering Manager, Infrastructure (all genders)",
+      "company": "Distribusion Technologies",
+      "role_group": "DevOps / Cloud",
       "location": "Remote job",
       "salary": "Not specified",
-      "tags": "Data Science, Remote",
+      "tags": "Technology, Remote",
       "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/rewire/remote-engagement-manager-data-ai-solutions-heidelberg-109390",
+      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-engineering-manager-infrastructure-all-genders-berlin-185616",
       "source": "Arbeitnow"
     },
     {
-      "title": "(Senior) Sales Manager - Cloud Solutions (UK&I)",
-      "company": "Impossiblecloud",
+      "title": "Subject Matter Expert (Lean Six Sigma and Lean/ DEVOPS INSTITUTE)",
+      "company": "Peoplecert",
       "role_group": "DevOps / Cloud",
-      "location": "Remote EU",
+      "location": "Germany",
       "salary": "Not specified",
-      "tags": "Sales",
+      "tags": "Writing/Editing, Education Management, Remote",
       "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/impossiblecloud/remote-senior-sales-manager-cloud-solutions-uki-148025",
+      "url": "https://www.arbeitnow.com/jobs/companies/peoplecert/remote-subject-matter-expert-lean-six-sigma-and-lean-devops-institute-germany-121570",
       "source": "Arbeitnow"
     },
     {
-      "title": "Software Engineer, Infrastructure",
-      "company": "Griffin",
-      "role_group": "DevOps / Cloud",
-      "location": "London or remote within the UK",
+      "title": "Engineering Lead",
+      "company": "PlannerPal",
+      "role_group": "Engineering",
+      "location": "London",
       "salary": "Not specified",
-      "tags": "Engineering",
+      "tags": "Remote, Software Development",
       "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/griffin/software-engineer-infrastructure-london-325090",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/plannerpal/engineering-lead-london-449302",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Principal Engineer, OT Controls Delivery",
+      "company": "Volta",
+      "role_group": "Engineering",
+      "location": "United Kingdom - Remote",
+      "salary": "Not specified",
+      "tags": "Delivery",
+      "published_at": "2026-12-03",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/volta/principal-engineer-ot-controls-delivery-london-391984",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Staff Site Reliability Engineer",
+      "company": "Adikteev",
+      "role_group": "Engineering",
+      "location": "Remote job",
+      "salary": "Not specified",
+      "tags": "Engineering, Remote",
+      "published_at": "2026-12-03",
+      "url": "https://www.arbeitnow.fr/jobs/companies/adikteev/remote-staff-site-reliability-engineer-paris-421510",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Full Stack Software Engineer – Produktentwicklung & Kundenbetreuung (m/w/d)",
+      "company": "BlitzSimple SA",
+      "role_group": "Full-Stack",
+      "location": "Porza",
+      "salary": "Not specified",
+      "tags": "Remote, Software Development",
+      "published_at": "2026-12-03",
+      "url": "https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
       "source": "Arbeitnow"
     },
     {
@@ -55,28 +99,6 @@
       "tags": "Information Technology and Services, Remote",
       "published_at": "2026-12-03",
       "url": "https://www.arbeitnow.ch/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-switzerland-17348",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Backend Engineer",
-      "company": "Duna",
-      "role_group": "Backend",
-      "location": "Remote (Europe)",
-      "salary": "Not specified",
-      "tags": "Engineering",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-backend-engineer-330980",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "(Senior) Infrastructure & Security Engineer",
-      "company": "Duna",
-      "role_group": "DevOps / Cloud",
-      "location": "Remote (Europe)",
-      "salary": "Not specified",
-      "tags": "Engineering",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-senior-infrastructure-security-engineer-289993",
       "source": "Arbeitnow"
     },
     {
@@ -231,17 +253,6 @@
       "tags": "REST",
       "published_at": "2026-11-04",
       "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
-      "source": "Remotive"
-    },
-    {
-      "title": "Freelance Copywriter",
-      "company": "Coalition Technologies",
-      "role_group": "Engineering",
-      "location": "Worldwide",
-      "salary": "$20k -$35k",
-      "tags": "accounting, excel, research, data analysis, bookkeeping",
-      "published_at": "2026-11-02",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
       "source": "Remotive"
     }
   ]
