@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-04T01:52:05Z",
-  "count": 28,
+  "updated_at": "2026-12-04T06:55:58Z",
+  "count": 29,
   "jobs": [
+    {
+      "title": "Data Engineer (Senior /Staff level)",
+      "company": "Joko",
+      "role_group": "Data",
+      "location": "Remote",
+      "salary": "Not specified",
+      "tags": "Data & Operations",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-data-engineer-senior-staff-level-226028",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "CAD Implementation / Application Support Engineer (Public Safety)",
+      "company": "Intetics 2",
+      "role_group": "Engineering",
+      "location": "France",
+      "salary": "Not specified",
+      "tags": "Information Technology and Services, Remote",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-france-1750",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Lead System Architect",
+      "company": "European Dynamics",
+      "role_group": "Engineering",
+      "location": "France",
+      "salary": "Not specified",
+      "tags": "Computer Software, PRD, Remote",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-lead-system-architect-france-98325",
+      "source": "Arbeitnow"
+    },
     {
       "title": "AI Solution Architect (m/w/d)",
       "company": "virtual7 GmbH",
@@ -124,17 +157,6 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Test Automation Engineer (Java) (3-month contract)",
-      "company": "gravity9",
-      "role_group": "Backend",
-      "location": "Remote job",
-      "salary": "Not specified",
-      "tags": "Remote",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gravity9/remote-senior-test-automation-engineer-java-3-month-contract-london-1369",
-      "source": "Arbeitnow"
-    },
-    {
       "title": "Full Stack Software Engineer – Produktentwicklung & Kundenbetreuung (m/w/d)",
       "company": "BlitzSimple SA",
       "role_group": "Full-Stack",
@@ -143,17 +165,6 @@
       "tags": "Remote, Software Development",
       "published_at": "2026-12-03",
       "url": "https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "CAD Implementation / Application Support Engineer (Public Safety)",
-      "company": "Intetics 2",
-      "role_group": "Engineering",
-      "location": "Switzerland",
-      "salary": "Not specified",
-      "tags": "Information Technology and Services, Remote",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.ch/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-switzerland-17348",
       "source": "Arbeitnow"
     },
     {
