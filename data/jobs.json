@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-04T12:59:18Z",
+  "updated_at": "2026-12-04T18:50:22Z",
   "count": 25,
   "jobs": [
+    {
+      "title": "Staff Data Scientist",
+      "company": "Duck Duck Go",
+      "role_group": "AI / ML",
+      "location": "Remote",
+      "salary": "Not specified",
+      "tags": "Data Science",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-data-scientist-306690",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Java Developer in SaaS Startup",
+      "company": "pathway solutions gmbh",
+      "role_group": "Backend",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Software Development",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/pathway-solutions-gmbh/senior-java-developer-in-saas-startup-berlin-210706",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "🔥Senior Sales Executive (m|w|d) Software as a Service",
+      "company": "ANGEHEUERT GmbH",
+      "role_group": "Engineering",
+      "location": "Remote Deutschlandweit",
+      "salary": "Not specified",
+      "tags": "Sales, high school or equivalent",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-sales-executive-mwd-software-as-a-service-458913",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT",
+      "company": "LILT (Production)",
+      "role_group": "AI / ML",
+      "location": "Remote",
+      "salary": "Not specified",
+      "tags": "LiltLancer Community",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Technical Reviewer (AI/ML & Cybersecurity) – Website Localization | Multiple Languages",
+      "company": "LILT (Production)",
+      "role_group": "AI / ML",
+      "location": "Remote",
+      "salary": "Not specified",
+      "tags": "LiltLancer Community",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
+      "source": "Arbeitnow"
+    },
     {
       "title": "(Senior) Product Designer (m/f/d)",
       "company": "1KOMMA5˚",
@@ -14,69 +69,14 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior DevOps Engineer",
-      "company": "sustaind GmbH",
-      "role_group": "DevOps / Cloud",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, System and Network Administration",
-      "published_at": "2026-12-04",
-      "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-393439",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Software Engineer",
-      "company": "sustaind GmbH",
+      "title": "Sales Engineer / Key Account Manager Europe (France / United Kingdom / Sweden) – M/F",
+      "company": "ICAPE GROUP",
       "role_group": "Engineering",
-      "location": "Berlin",
+      "location": "Aylesbury",
       "salary": "Not specified",
-      "tags": "Remote, Software Development",
+      "tags": "Remote, Sales Engineer",
       "published_at": "2026-12-04",
-      "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-software-engineer-berlin-186219",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "(Senior) Network Engineer (m/w/d)",
-      "company": "noris network AG",
-      "role_group": "Engineering",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, System and Network Administration",
-      "published_at": "2026-12-04",
-      "url": "https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-network-engineer-berlin-442141",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Mandatory/Voluntary Internship(Unpaid): Agentic Backend / Full-Stack Developer for AI SaaS",
-      "company": "IndieKidz GmbH",
-      "role_group": "AI / ML",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, Software Development",
-      "published_at": "2026-12-04",
-      "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/mandatory-voluntary-internshipunpaid-agentic-backend-full-stack-developer-for-ai-saas-berlin-19037",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Python Backend Engineer (m/f/x)",
-      "company": "Makersite GmbH",
-      "role_group": "Backend",
-      "location": "Remote job",
-      "salary": "Not specified",
-      "tags": "Technology, Remote",
-      "published_at": "2026-12-04",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-192477",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Data Engineer (Senior /Staff level)",
-      "company": "Joko",
-      "role_group": "Data",
-      "location": "Remote",
-      "salary": "Not specified",
-      "tags": "Data & Operations",
-      "published_at": "2026-12-04",
-      "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-data-engineer-senior-staff-level-226028",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/icape-group/sales-engineer-key-account-manager-europe-france-united-kingdom-sweden-m-f-aylesbury-440806",
       "source": "Arbeitnow"
     },
     {
@@ -91,6 +91,17 @@
       "source": "Arbeitnow"
     },
     {
+      "title": "AI Benchmark Engineer | Native Language Specialist - Dutch - Remote",
+      "company": "LILT (Production)",
+      "role_group": "AI / ML",
+      "location": "Netherlands (Remote)",
+      "salary": "Not specified",
+      "tags": "LiltLancer Community",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.nl/jobs/companies/lilt-production/ai-benchmark-engineer-native-language-specialist-dutch-remote-rotterdam-59741",
+      "source": "Arbeitnow"
+    },
+    {
       "title": "Quality Platform Lead",
       "company": "Vio",
       "role_group": "DevOps / Cloud",
@@ -99,17 +110,6 @@
       "tags": "Engineering & Technology",
       "published_at": "2026-12-04",
       "url": "https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Full Stack Software Engineer – Produktentwicklung & Kundenbetreuung (m/w/d)",
-      "company": "BlitzSimple SA",
-      "role_group": "Full-Stack",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, Software Development",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
       "source": "Arbeitnow"
     },
     {

@@ -1,6 +1,6 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--04T12%3A59%3A18Z-brightgreen?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--04T18%3A50%3A22Z-brightgreen?style=flat-square)
 ![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-25-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
@@ -13,16 +13,16 @@
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Staff Data Scientist](https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-data-scientist-306690) | Duck Duck Go | `AI / ML` | Remote | Not specified | 2026-12-04 |
+| [Senior Java Developer in SaaS Startup](https://www.arbeitnow.com/jobs/companies/pathway-solutions-gmbh/senior-java-developer-in-saas-startup-berlin-210706) | pathway solutions gmbh | `Backend` | Berlin | Not specified | 2026-12-04 |
+| [🔥Senior Sales Executive (m\|w\|d) Software as a Service](https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-sales-executive-mwd-software-as-a-service-458913) | ANGEHEUERT GmbH | `Engineering` | Remote Deutschlandweit | Not specified | 2026-12-04 |
+| [Technical Localization Tester (AI/ML & Cybersecurity)…](https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085) | LILT (Production) | `AI / ML` | Remote | Not specified | 2026-12-04 |
+| [Technical Reviewer (AI/ML & Cybersecurity) – Website L…](https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440) | LILT (Production) | `AI / ML` | Remote | Not specified | 2026-12-04 |
 | [(Senior) Product Designer (m/f/d)](https://www.arbeitnow.com/jobs/companies/1komma50/senior-product-designer-berlin-49784) | 1KOMMA5˚ | `Engineering` | Berlin | Not specified | 2026-12-04 |
-| [Senior DevOps Engineer](https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-393439) | sustaind GmbH | `DevOps / Cloud` | Berlin | Not specified | 2026-12-04 |
-| [Senior Software Engineer](https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-software-engineer-berlin-186219) | sustaind GmbH | `Engineering` | Berlin | Not specified | 2026-12-04 |
-| [(Senior) Network Engineer (m/w/d)](https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-network-engineer-berlin-442141) | noris network AG | `Engineering` | Berlin | Not specified | 2026-12-04 |
-| [Mandatory/Voluntary Internship(Unpaid): Agentic Backen…](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/mandatory-voluntary-internshipunpaid-agentic-backend-full-stack-developer-for-ai-saas-berlin-19037) | IndieKidz GmbH | `AI / ML` | Berlin | Not specified | 2026-12-04 |
-| [Senior Python Backend Engineer (m/f/x)](https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-192477) | Makersite GmbH | `Backend` | Remote job | Not specified | 2026-12-04 |
-| [Data Engineer (Senior /Staff level)](https://www.arbeitnow.com/jobs/companies/joko/remote-data-engineer-senior-staff-level-226028) | Joko | `Data` | Remote | Not specified | 2026-12-04 |
+| [Sales Engineer / Key Account Manager Europe (France /…](https://www.arbeitnow.co.uk/jobs/companies/icape-group/sales-engineer-key-account-manager-europe-france-united-kingdom-sweden-m-f-aylesbury-440806) | ICAPE GROUP | `Engineering` | Aylesbury | Not specified | 2026-12-04 |
 | [CAD Implementation / Application Support Engineer (Pub…](https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-france-1750) | Intetics 2 | `Engineering` | France | Not specified | 2026-12-04 |
+| [AI Benchmark Engineer \| Native Language Specialist -…](https://www.arbeitnow.nl/jobs/companies/lilt-production/ai-benchmark-engineer-native-language-specialist-dutch-remote-rotterdam-59741) | LILT (Production) | `AI / ML` | Netherlands (Remote) | Not specified | 2026-12-04 |
 | [Quality Platform Lead](https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167) | Vio | `DevOps / Cloud` | Remote | Not specified | 2026-12-04 |
-| [Full Stack Software Engineer – Produktentwicklung & Ku…](https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868) | BlitzSimple SA | `Full-Stack` | Berlin | Not specified | 2026-12-03 |
 | [Freelance Copywriter](https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306) | Coalition Technologies | `Engineering` | Worldwide | $20k -$35k | 2026-12-02 |
 | [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) | Fluence International, Inc. | `DevOps / Cloud` | Worldwide | $3.5k–$5k/month | 2026-11-29 |
 | [Produktspezialist:in (German-speaking)](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) | Creative Force | `AI / ML` | Europe, EMEA, Germany,… | Not specified | 2026-11-25 |
