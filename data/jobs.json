@@ -1,7 +1,73 @@
 {
-  "updated_at": "2026-12-04T06:55:58Z",
-  "count": 29,
+  "updated_at": "2026-12-04T12:59:18Z",
+  "count": 25,
   "jobs": [
+    {
+      "title": "(Senior) Product Designer (m/f/d)",
+      "company": "1KOMMA5˚",
+      "role_group": "Engineering",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Software Development",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/senior-product-designer-berlin-49784",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "sustaind GmbH",
+      "role_group": "DevOps / Cloud",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, System and Network Administration",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-393439",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "sustaind GmbH",
+      "role_group": "Engineering",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Software Development",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-software-engineer-berlin-186219",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "(Senior) Network Engineer (m/w/d)",
+      "company": "noris network AG",
+      "role_group": "Engineering",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, System and Network Administration",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-network-engineer-berlin-442141",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Mandatory/Voluntary Internship(Unpaid): Agentic Backend / Full-Stack Developer for AI SaaS",
+      "company": "IndieKidz GmbH",
+      "role_group": "AI / ML",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Software Development",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/mandatory-voluntary-internshipunpaid-agentic-backend-full-stack-developer-for-ai-saas-berlin-19037",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Python Backend Engineer (m/f/x)",
+      "company": "Makersite GmbH",
+      "role_group": "Backend",
+      "location": "Remote job",
+      "salary": "Not specified",
+      "tags": "Technology, Remote",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-192477",
+      "source": "Arbeitnow"
+    },
     {
       "title": "Data Engineer (Senior /Staff level)",
       "company": "Joko",
@@ -25,135 +91,14 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Lead System Architect",
-      "company": "European Dynamics",
-      "role_group": "Engineering",
-      "location": "France",
+      "title": "Quality Platform Lead",
+      "company": "Vio",
+      "role_group": "DevOps / Cloud",
+      "location": "Remote",
       "salary": "Not specified",
-      "tags": "Computer Software, PRD, Remote",
+      "tags": "Engineering & Technology",
       "published_at": "2026-12-04",
-      "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-lead-system-architect-france-98325",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "AI Solution Architect (m/w/d)",
-      "company": "virtual7 GmbH",
-      "role_group": "AI / ML",
-      "location": "Homeoffice",
-      "salary": "Not specified",
-      "tags": "Customer Cluster Environment, Transportation & Energy, Remote",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-327827",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Oracle Data Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "role_group": "Data",
-      "location": "Homeoffice",
-      "salary": "Not specified",
-      "tags": "Customer Cluster Finance, Remote",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-38415",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "role_group": "Engineering",
-      "location": "Homeoffice",
-      "salary": "Not specified",
-      "tags": "Customer Cluster Defense & Public Security, Remote",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-78010",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-      "company": "virtual7 GmbH",
-      "role_group": "Engineering",
-      "location": "Homeoffice",
-      "salary": "Not specified",
-      "tags": "Customer Cluster Healthcare, Remote",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-183089",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Fachkraft für Arbeitssicherheit / Sicherheitsingenieur*in Stuttgart",
-      "company": "HSE Health and Safety Experts GmbH",
-      "role_group": "Engineering",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, Engineering",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/hse-health-and-safety-experts-gmbh/fachkraft-fur-arbeitssicherheit-sicherheitsingenieurin-stuttgart-berlin-89661",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Fachkraft für Arbeitssicherheit / Sicherheitsingenieur*in München",
-      "company": "HSE Health and Safety Experts GmbH",
-      "role_group": "Engineering",
-      "location": "Berlin",
-      "salary": "Not specified",
-      "tags": "Remote, Engineering",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/hse-health-and-safety-experts-gmbh/fachkraft-fur-arbeitssicherheit-sicherheitsingenieurin-munchen-berlin-367952",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Manager Robotic Sales Engineering (m/f/d)",
-      "company": "RobCo",
-      "role_group": "Engineering",
-      "location": "Germany - Remote",
-      "salary": "Not specified",
-      "tags": "Revenue",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/robco/remote-manager-robotic-sales-engineering-60825",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Sales Engineer",
-      "company": "RobCo",
-      "role_group": "Engineering",
-      "location": "Germany - Remote",
-      "salary": "Not specified",
-      "tags": "Revenue",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/robco/remote-senior-sales-engineer-183967",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Staff Software Engineer, Autonomy",
-      "company": "Swarmaero",
-      "role_group": "Engineering",
-      "location": "Remote",
-      "salary": "Not specified",
-      "tags": "Legion",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-staff-software-engineer-autonomy-480197",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Forward Deployed Engineer II",
-      "company": "Swarmaero",
-      "role_group": "Engineering",
-      "location": "Remote",
-      "salary": "Not specified",
-      "tags": "Legion",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-forward-deployed-engineer-ii-162014",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Software Engineer, Autonomy",
-      "company": "Swarmaero",
-      "role_group": "Engineering",
-      "location": "Remote",
-      "salary": "Not specified",
-      "tags": "Legion",
-      "published_at": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-software-engineer-autonomy-436420",
+      "url": "https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167",
       "source": "Arbeitnow"
     },
     {
@@ -166,6 +111,17 @@
       "published_at": "2026-12-03",
       "url": "https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
       "source": "Arbeitnow"
+    },
+    {
+      "title": "Freelance Copywriter",
+      "company": "Coalition Technologies",
+      "role_group": "Engineering",
+      "location": "Worldwide",
+      "salary": "$20k -$35k",
+      "tags": "accounting, excel, research, data analysis, bookkeeping",
+      "published_at": "2026-12-02",
+      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+      "source": "Remotive"
     },
     {
       "title": "Full-Stack Developer",

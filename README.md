@@ -1,7 +1,7 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--04T06%3A55%3A58Z-brightgreen?style=flat-square)
-![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-29-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--04T12%3A59%3A18Z-brightgreen?style=flat-square)
+![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-25-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Twice-daily auto-updated board of verified remote software engineering, AI/ML, DevOps, and developer jobs.**
@@ -9,25 +9,21 @@
 🌐 **Searchable Job Board:** [https://oneforallhub.github.io/daily-remote-tech-jobs/](https://oneforallhub.github.io/daily-remote-tech-jobs/)
 📦 **JSON:** [`data/jobs.json`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.json) · **CSV:** [`data/jobs.csv`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.csv)
 
-## Latest Remote Tech Openings (29)
+## Latest Remote Tech Openings (25)
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [(Senior) Product Designer (m/f/d)](https://www.arbeitnow.com/jobs/companies/1komma50/senior-product-designer-berlin-49784) | 1KOMMA5˚ | `Engineering` | Berlin | Not specified | 2026-12-04 |
+| [Senior DevOps Engineer](https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-393439) | sustaind GmbH | `DevOps / Cloud` | Berlin | Not specified | 2026-12-04 |
+| [Senior Software Engineer](https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-software-engineer-berlin-186219) | sustaind GmbH | `Engineering` | Berlin | Not specified | 2026-12-04 |
+| [(Senior) Network Engineer (m/w/d)](https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-network-engineer-berlin-442141) | noris network AG | `Engineering` | Berlin | Not specified | 2026-12-04 |
+| [Mandatory/Voluntary Internship(Unpaid): Agentic Backen…](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/mandatory-voluntary-internshipunpaid-agentic-backend-full-stack-developer-for-ai-saas-berlin-19037) | IndieKidz GmbH | `AI / ML` | Berlin | Not specified | 2026-12-04 |
+| [Senior Python Backend Engineer (m/f/x)](https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-192477) | Makersite GmbH | `Backend` | Remote job | Not specified | 2026-12-04 |
 | [Data Engineer (Senior /Staff level)](https://www.arbeitnow.com/jobs/companies/joko/remote-data-engineer-senior-staff-level-226028) | Joko | `Data` | Remote | Not specified | 2026-12-04 |
 | [CAD Implementation / Application Support Engineer (Pub…](https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-france-1750) | Intetics 2 | `Engineering` | France | Not specified | 2026-12-04 |
-| [Lead System Architect](https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-lead-system-architect-france-98325) | European Dynamics | `Engineering` | France | Not specified | 2026-12-04 |
-| [AI Solution Architect (m/w/d)](https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-327827) | virtual7 GmbH | `AI / ML` | Homeoffice | Not specified | 2026-12-03 |
-| [Senior Oracle Data Engineer (m/w/d)](https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-38415) | virtual7 GmbH | `Data` | Homeoffice | Not specified | 2026-12-03 |
-| [Detection & Security Automation Engineer (m/w/d)](https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-78010) | virtual7 GmbH | `Engineering` | Homeoffice | Not specified | 2026-12-03 |
-| [Lead Software Architect im Bereich Healthcare / GKV (m…](https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-183089) | virtual7 GmbH | `Engineering` | Homeoffice | Not specified | 2026-12-03 |
-| [Fachkraft für Arbeitssicherheit / Sicherheitsingenieur…](https://www.arbeitnow.com/jobs/companies/hse-health-and-safety-experts-gmbh/fachkraft-fur-arbeitssicherheit-sicherheitsingenieurin-stuttgart-berlin-89661) | HSE Health and Safety Exper… | `Engineering` | Berlin | Not specified | 2026-12-03 |
-| [Fachkraft für Arbeitssicherheit / Sicherheitsingenieur…](https://www.arbeitnow.com/jobs/companies/hse-health-and-safety-experts-gmbh/fachkraft-fur-arbeitssicherheit-sicherheitsingenieurin-munchen-berlin-367952) | HSE Health and Safety Exper… | `Engineering` | Berlin | Not specified | 2026-12-03 |
-| [Manager Robotic Sales Engineering (m/f/d)](https://www.arbeitnow.com/jobs/companies/robco/remote-manager-robotic-sales-engineering-60825) | RobCo | `Engineering` | Germany - Remote | Not specified | 2026-12-03 |
-| [Senior Sales Engineer](https://www.arbeitnow.com/jobs/companies/robco/remote-senior-sales-engineer-183967) | RobCo | `Engineering` | Germany - Remote | Not specified | 2026-12-03 |
-| [Staff Software Engineer, Autonomy](https://www.arbeitnow.com/jobs/companies/swarmaero/remote-staff-software-engineer-autonomy-480197) | Swarmaero | `Engineering` | Remote | Not specified | 2026-12-03 |
-| [Forward Deployed Engineer II](https://www.arbeitnow.com/jobs/companies/swarmaero/remote-forward-deployed-engineer-ii-162014) | Swarmaero | `Engineering` | Remote | Not specified | 2026-12-03 |
-| [Software Engineer, Autonomy](https://www.arbeitnow.com/jobs/companies/swarmaero/remote-software-engineer-autonomy-436420) | Swarmaero | `Engineering` | Remote | Not specified | 2026-12-03 |
+| [Quality Platform Lead](https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167) | Vio | `DevOps / Cloud` | Remote | Not specified | 2026-12-04 |
 | [Full Stack Software Engineer – Produktentwicklung & Ku…](https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868) | BlitzSimple SA | `Full-Stack` | Berlin | Not specified | 2026-12-03 |
+| [Freelance Copywriter](https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306) | Coalition Technologies | `Engineering` | Worldwide | $20k -$35k | 2026-12-02 |
 | [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) | Fluence International, Inc. | `DevOps / Cloud` | Worldwide | $3.5k–$5k/month | 2026-11-29 |
 | [Produktspezialist:in (German-speaking)](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) | Creative Force | `AI / ML` | Europe, EMEA, Germany,… | Not specified | 2026-11-25 |
 | [WordPress Theme & Plugin Developer](https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179) | Steward Web Development | `Full-Stack` | Americas, LATAM, Canada… | $57K - $67K | 2026-11-24 |
