@@ -1,7 +1,7 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--04T18%3A50%3A22Z-brightgreen?style=flat-square)
-![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-25-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--05T00%3A54%3A02Z-brightgreen?style=flat-square)
+![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-27-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Twice-daily auto-updated board of verified remote software engineering, AI/ML, DevOps, and developer jobs.**
@@ -9,18 +9,20 @@
 🌐 **Searchable Job Board:** [https://oneforallhub.github.io/daily-remote-tech-jobs/](https://oneforallhub.github.io/daily-remote-tech-jobs/)
 📦 **JSON:** [`data/jobs.json`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.json) · **CSV:** [`data/jobs.csv`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.csv)
 
-## Latest Remote Tech Openings (25)
+## Latest Remote Tech Openings (27)
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Senior Paid Social Manager (m/w/d) – Meta Ads \| 100 %…](https://www.arbeitnow.com/jobs/companies/performance-marketing-agentur-firststars-gmbh/senior-paid-social-manager-meta-ads-100-remote-berlin-159988) | Performance Marketing Agent… | `AI / ML` | Berlin | Not specified | 2026-12-04 |
+| [IT-Berater/IT-Consultant für DATEV-Digitalisierung (m/…](https://www.arbeitnow.com/jobs/companies/kanzleiwerk-gmbh/it-berater-it-consultant-fur-datev-digitalisierung-berlin-422393) | KanzleiWerk GmbH | `Engineering` | Berlin | Not specified | 2026-12-04 |
+| [Business Developer B2B & Sales Ops (Freelance)](https://www.arbeitnow.com/jobs/companies/affinity/business-developer-b2b-sales-ops-freelance-berlin-39537) | AFFINITY | `Engineering` | Berlin | Not specified | 2026-12-04 |
+| [Gebietsverkaufsleiter (w/m/x) CNC-Drehmaschinen (BaWü-…](https://www.arbeitnow.com/jobs/companies/rg-personnel-consulting/gebietsverkaufsleiter-cnc-drehmaschinen-berlin-231499) | RG personnel consulting | `Engineering` | Berlin | Not specified | 2026-12-04 |
 | [Staff Data Scientist](https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-data-scientist-306690) | Duck Duck Go | `AI / ML` | Remote | Not specified | 2026-12-04 |
 | [Senior Java Developer in SaaS Startup](https://www.arbeitnow.com/jobs/companies/pathway-solutions-gmbh/senior-java-developer-in-saas-startup-berlin-210706) | pathway solutions gmbh | `Backend` | Berlin | Not specified | 2026-12-04 |
 | [🔥Senior Sales Executive (m\|w\|d) Software as a Service](https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-sales-executive-mwd-software-as-a-service-458913) | ANGEHEUERT GmbH | `Engineering` | Remote Deutschlandweit | Not specified | 2026-12-04 |
-| [Technical Localization Tester (AI/ML & Cybersecurity)…](https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085) | LILT (Production) | `AI / ML` | Remote | Not specified | 2026-12-04 |
-| [Technical Reviewer (AI/ML & Cybersecurity) – Website L…](https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440) | LILT (Production) | `AI / ML` | Remote | Not specified | 2026-12-04 |
-| [(Senior) Product Designer (m/f/d)](https://www.arbeitnow.com/jobs/companies/1komma50/senior-product-designer-berlin-49784) | 1KOMMA5˚ | `Engineering` | Berlin | Not specified | 2026-12-04 |
-| [Sales Engineer / Key Account Manager Europe (France /…](https://www.arbeitnow.co.uk/jobs/companies/icape-group/sales-engineer-key-account-manager-europe-france-united-kingdom-sweden-m-f-aylesbury-440806) | ICAPE GROUP | `Engineering` | Aylesbury | Not specified | 2026-12-04 |
-| [CAD Implementation / Application Support Engineer (Pub…](https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-france-1750) | Intetics 2 | `Engineering` | France | Not specified | 2026-12-04 |
+| [Développeur·se Back-end senior : nouvelle app avec +1M…](https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-353839) | iara. | `Backend` | Paris | Not specified | 2026-12-04 |
+| [Senior AI Engineer 🇪🇺](https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-ai-engineer-paris-405374) | Pennylane SAS | `AI / ML` | All France (remote) | Not specified | 2026-12-04 |
+| [Sales Engineer / Key Account Manager Europe (France /…](https://www.arbeitnow.fr/jobs/companies/icape-group/sales-engineer-key-account-manager-europe-france-united-kingdom-sweden-m-f-fontenay-aux-roses-381061) | ICAPE GROUP | `Engineering` | Fontenay-aux-Roses | Not specified | 2026-12-04 |
 | [AI Benchmark Engineer \| Native Language Specialist -…](https://www.arbeitnow.nl/jobs/companies/lilt-production/ai-benchmark-engineer-native-language-specialist-dutch-remote-rotterdam-59741) | LILT (Production) | `AI / ML` | Netherlands (Remote) | Not specified | 2026-12-04 |
 | [Quality Platform Lead](https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167) | Vio | `DevOps / Cloud` | Remote | Not specified | 2026-12-04 |
 | [Freelance Copywriter](https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306) | Coalition Technologies | `Engineering` | Worldwide | $20k -$35k | 2026-12-02 |

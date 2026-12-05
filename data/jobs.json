@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-12-04T18:50:22Z",
-  "count": 25,
+  "updated_at": "2026-12-05T00:54:02Z",
+  "count": 27,
   "jobs": [
+    {
+      "title": "Senior Paid Social Manager (m/w/d) – Meta Ads | 100 % Remote",
+      "company": "Performance Marketing Agentur firststars GmbH",
+      "role_group": "AI / ML",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Online Marketing",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/performance-marketing-agentur-firststars-gmbh/senior-paid-social-manager-meta-ads-100-remote-berlin-159988",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "IT-Berater/IT-Consultant für DATEV-Digitalisierung (m/w/d)",
+      "company": "KanzleiWerk GmbH",
+      "role_group": "Engineering",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Consulting, Engineering",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/kanzleiwerk-gmbh/it-berater-it-consultant-fur-datev-digitalisierung-berlin-422393",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Business Developer B2B & Sales Ops (Freelance)",
+      "company": "AFFINITY",
+      "role_group": "Engineering",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Business Development",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/affinity/business-developer-b2b-sales-ops-freelance-berlin-39537",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Gebietsverkaufsleiter (w/m/x) CNC-Drehmaschinen (BaWü-Nord)",
+      "company": "RG personnel consulting",
+      "role_group": "Engineering",
+      "location": "Berlin",
+      "salary": "Not specified",
+      "tags": "Remote, Sales Engineer",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/rg-personnel-consulting/gebietsverkaufsleiter-cnc-drehmaschinen-berlin-231499",
+      "source": "Arbeitnow"
+    },
     {
       "title": "Staff Data Scientist",
       "company": "Duck Duck Go",
@@ -36,58 +80,36 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT",
-      "company": "LILT (Production)",
-      "role_group": "AI / ML",
-      "location": "Remote",
-      "salary": "Not specified",
-      "tags": "LiltLancer Community",
-      "published_at": "2026-12-04",
-      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Technical Reviewer (AI/ML & Cybersecurity) – Website Localization | Multiple Languages",
-      "company": "LILT (Production)",
-      "role_group": "AI / ML",
-      "location": "Remote",
-      "salary": "Not specified",
-      "tags": "LiltLancer Community",
-      "published_at": "2026-12-04",
-      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "(Senior) Product Designer (m/f/d)",
-      "company": "1KOMMA5˚",
-      "role_group": "Engineering",
-      "location": "Berlin",
+      "title": "Développeur·se Back-end senior : nouvelle app avec +1M users prête à passer un cap !",
+      "company": "iara.",
+      "role_group": "Backend",
+      "location": "Paris",
       "salary": "Not specified",
       "tags": "Remote, Software Development",
       "published_at": "2026-12-04",
-      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/senior-product-designer-berlin-49784",
+      "url": "https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-353839",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior AI Engineer 🇪🇺",
+      "company": "Pennylane SAS",
+      "role_group": "AI / ML",
+      "location": "All France (remote)",
+      "salary": "Not specified",
+      "tags": "Tech",
+      "published_at": "2026-12-04",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-ai-engineer-paris-405374",
       "source": "Arbeitnow"
     },
     {
       "title": "Sales Engineer / Key Account Manager Europe (France / United Kingdom / Sweden) – M/F",
       "company": "ICAPE GROUP",
       "role_group": "Engineering",
-      "location": "Aylesbury",
+      "location": "Fontenay-aux-Roses",
       "salary": "Not specified",
       "tags": "Remote, Sales Engineer",
       "published_at": "2026-12-04",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/icape-group/sales-engineer-key-account-manager-europe-france-united-kingdom-sweden-m-f-aylesbury-440806",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "CAD Implementation / Application Support Engineer (Public Safety)",
-      "company": "Intetics 2",
-      "role_group": "Engineering",
-      "location": "France",
-      "salary": "Not specified",
-      "tags": "Information Technology and Services, Remote",
-      "published_at": "2026-12-04",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-france-1750",
+      "url": "https://www.arbeitnow.fr/jobs/companies/icape-group/sales-engineer-key-account-manager-europe-france-united-kingdom-sweden-m-f-fontenay-aux-roses-381061",
       "source": "Arbeitnow"
     },
     {
