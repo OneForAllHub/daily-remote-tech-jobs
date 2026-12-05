@@ -1,7 +1,7 @@
 # Daily Remote Tech & AI Jobs 💼🌍
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--05T06%3A51%3A17Z-brightgreen?style=flat-square)
-![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-21-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--05T12%3A45%3A40Z-brightgreen?style=flat-square)
+![Active Jobs](https://img.shields.io/badge/Remote%20Jobs-17-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Twice-daily auto-updated board of verified remote software engineering, AI/ML, DevOps, and developer jobs.**
@@ -9,16 +9,13 @@
 🌐 **Searchable Job Board:** [https://oneforallhub.github.io/daily-remote-tech-jobs/](https://oneforallhub.github.io/daily-remote-tech-jobs/)
 📦 **JSON:** [`data/jobs.json`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.json) · **CSV:** [`data/jobs.csv`](https://raw.githubusercontent.com/OneForAllHub/daily-remote-tech-jobs/main/data/jobs.csv)
 
-## Latest Remote Tech Openings (21)
+## Latest Remote Tech Openings (17)
 
 | Role | Company | Category | Location | Salary | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Software Engineer, Security and Compliance](https://www.arbeitnow.co.uk/jobs/companies/griffin/software-engineer-security-and-compliance-london-201019) | Griffin | `Engineering` | London or remote within… | Not specified | 2026-12-05 |
-| [Integration Engineer (EMEA)](https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-integration-engineer-emea-131240) | Constructor | `Engineering` | Remote | Not specified | 2026-12-05 |
-| [Technical Integration Specialist (EMEA)](https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-technical-integration-specialist-emea-460462) | Constructor | `Engineering` | Remote | Not specified | 2026-12-05 |
-| [Senior Staff SRE, Architecture Engineering: Hosted Run…](https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-staff-sre-architecture-engineering-hosted-runners-173975) | gitlab | `DevOps / Cloud` | Remote | Not specified | 2026-12-05 |
+| [🔥Senior Sales Executive (m\|w\|d) Software as a Service](https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-sales-executive-mwd-software-as-a-service-439182) | ANGEHEUERT GmbH | `Engineering` | Homeoffice | Not specified | 2026-12-05 |
 | [Technical Support Engineer, L2](https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-343391) | Lemonway | `Engineering` | Poste à distance | Not specified | 2026-12-05 |
-| [Développeur·se Back-end senior : nouvelle app avec +1M…](https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-353839) | iara. | `Backend` | Paris | Not specified | 2026-12-04 |
+| [Software Test Engineer](https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-58095) | SwissPeak Partners GmbH | `Engineering` | Remote job | Not specified | 2026-12-05 |
 | [Freelance Copywriter](https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306) | Coalition Technologies | `Engineering` | Worldwide | $20k -$35k | 2026-12-02 |
 | [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) | Fluence International, Inc. | `DevOps / Cloud` | Worldwide | $3.5k–$5k/month | 2026-11-29 |
 | [Produktspezialist:in (German-speaking)](https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212) | Creative Force | `AI / ML` | Europe, EMEA, Germany,… | Not specified | 2026-11-25 |
@@ -33,7 +30,6 @@
 | [Inside Sales Contractor](https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540) | Credit Wellness, LLC | `Engineering` | Worldwide | OTE $25k - $35k | 2026-11-08 |
 | [Tier III Service Desk Engineer](https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045) | Unio Digital | `Engineering` | Worldwide | Not specified | 2026-11-07 |
 | [US Remote Patient Care Advocate (Customer Service)](https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168) | VXI Global Solutions | `Engineering` | USA | $25k - $35k | 2026-11-06 |
-| [Freelance Writer](https://remotive.com/remote-jobs/writing/freelance-writer-1185979) | IAPWE | `Engineering` | Worldwide | $50-$75 /hour | 2026-11-04 |
 
 ## Dedicated Topic & SEO Pages
 
